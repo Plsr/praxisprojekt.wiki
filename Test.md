@@ -1,1 +1,1 @@
-This is just a test for local writing
+This is just a test for local writing.
