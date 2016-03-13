@@ -30,5 +30,5 @@ The desired outcome would be an artefact that guides students through the possib
 
 _It still has to be determined if the artefact should only offer solutions or should also explain these solutions in a compressed way._  
 The argumentation for or against the explanation of backgrounds is the following:  
-On one hand, the projects is executed at an educational organisation and therefore it would only make sense to educate the people using the artefact and not just offering solutions.  
+On one hand, the project is executed at an educational organisation and therefore it would only make sense to educate the people using the artefact and not just offering solutions.  
 On the other hand, the artefact only aims to support projects that take place after GdvK and one can assume that the people using the artefact already passed GdvK and therefor know the reasoning behind the solutions.
