@@ -28,6 +28,8 @@ The desired outcome would be an artefact that guides students through the possib
 * the time left to improve the visual appearance of the project
 * to which grade the project should be improved
 
+_It still has to be determined if the artefact should only offer solutions or should also explain these solutions in a compressed way._
+
 ### The solution
 The solution would be some form of checklist the student can evaluate the basic
 design expertise of their project on.  
