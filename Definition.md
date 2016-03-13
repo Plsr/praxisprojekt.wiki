@@ -28,19 +28,7 @@ The desired outcome would be an artefact that guides students through the possib
 * the time left to improve the visual appearance of the project
 * to which grade the project should be improved
 
-_It still has to be determined if the artefact should only offer solutions or should also explain these solutions in a compressed way._
-
-### The solution
-The solution would be some form of checklist the student can evaluate the basic
-design expertise of their project on.  
-It's content should be very compressed and only care about the outcomes for the
-students project, not their understanding of backgrounds. This step sounds rather
-radical for a project on an educational institution, but we can assume that the
-students using this solution already passed GdvK and therefor have a decent knowledge
-of the backgrounds.  
-
-```
-TODO:  
-- Should the solution be more than compressed contents of GdvK?
-- Move away from a concrete term as "checklist" at this early stage
-```
+_It still has to be determined if the artefact should only offer solutions or should also explain these solutions in a compressed way._  
+The argumentation for or against the explanation of backgrounds is the following:  
+On one hand, the projects is executed at an educational organisation and therefore it would only make sense to educate the people using the artefact and not just offering solutions.  
+On the other hand, the artefact only aims to support projects that take place after GdvK and one can assume that the people using the artefact already passed GdvK and therefor know the reasoning behind the solutions.
