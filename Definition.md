@@ -33,6 +33,7 @@ of the backgrounds.
 ```
 TODO:  
 - Should the solution be more than compressed contents of GdvK?
+- Move away from a concrete term as "checklist" at this early stage
 ```
 
 ### The Desired Outcome
