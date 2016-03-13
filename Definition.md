@@ -19,6 +19,7 @@ would just follow some basic rules.
 ```
 TODO:
 - Define the core problem better
+- Identify the Project/Deliverables affected by this problem
 ```
 
 ### The solution
