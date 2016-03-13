@@ -5,9 +5,8 @@ is no explicit and definite solution. For more approaches towards the possible
 solutions and approaches, please visit the approaches-section.
 
 ### The Problem
-The curse Media Informatics offer a wide range of insights in both areas, informatics
-and the field of "media" (the term is kept rather broad intentionally). In this
-field of media, the field of design is included, manifested through the two courses MCI (HCI)
+The curse Media Informatics offers a wide range of insights in both areas, informatics
+and the broader field of "media" (due to the different disciplines that are being taught, this field is defined blurry by intention). This field of media includes two basic courses aimed towards education in design, MCI (HCI)
 and GdvK (Basics of visual communication), where MCI is more theoretical, covering
 the field of UX Design and GdvK is rather practical and visual, covering the field of UI
 Design.  
