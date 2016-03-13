@@ -16,6 +16,11 @@ projects that ignore the basic which are being taught in GdvK. Many of these pro
 could be a lot more usable and would make a much better first impression if they
 would just follow some basic rules.
 
+```
+TODO:
+- Define the core problem better
+```
+
 ### The solution
 The solution would be some form of checklist the student can evaluate the basic
 design expertise of their project on.  
