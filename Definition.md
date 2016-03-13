@@ -22,6 +22,12 @@ TODO:
 - Identify the Project/Deliverables affected by this problem
 ```
 
+### The Desired Outcome
+The desired outcome would be an artefact that guides students through the possibilities to improve their projects. It should take into account:  
+* the stage of the project
+* the time left to improve the visual appearance of the project
+* to which grade the project should be improved
+
 ### The solution
 The solution would be some form of checklist the student can evaluate the basic
 design expertise of their project on.  
@@ -36,5 +42,3 @@ TODO:
 - Should the solution be more than compressed contents of GdvK?
 - Move away from a concrete term as "checklist" at this early stage
 ```
-
-### The Desired Outcome
