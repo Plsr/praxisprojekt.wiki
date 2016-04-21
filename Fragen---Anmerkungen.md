@@ -5,3 +5,4 @@ Eine lose Sammlung von noch zu klärenden Fragen und vielversprechenden Ideen
 * In welchem Medium wird sich das Tool manifestieren?
 * Wie unterscheiden sich verschiedene Artefakte / wo überschneiden sie sich?
 * Den begriff "Workflow" auf einer abstrakteren Ebene betrachten
+* Modular Design
