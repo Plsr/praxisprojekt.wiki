@@ -7,3 +7,4 @@ Eine lose Sammlung von noch zu klärenden Fragen und vielversprechenden Ideen
 * Den begriff "Workflow" auf einer abstrakteren Ebene betrachten
 * Modular Design
 * Farbpaletten
+* Wichtigkeit von Text!
