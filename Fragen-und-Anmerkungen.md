@@ -8,3 +8,4 @@ Eine lose Sammlung von noch zu klärenden Fragen und vielversprechenden Ideen
 * Modular Design
 * Farbpaletten
 * Wichtigkeit von Text!
+* Wie ist Ästhetike definiert?
