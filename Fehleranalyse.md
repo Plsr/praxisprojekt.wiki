@@ -28,5 +28,25 @@ Zum Schluß muss außerdem darauf verwiesen werden, dass die interaktiven Artefa
 
 ## Welche Fehler sind aufgetreten?
 
+Die nachfolgende List liefert einen Überblick über die aufgetretenen Fehle, in absteigender Reihenfolge der Häufigkeit ihres Auftretens.  
+
+* **Fehler bim Einsatz von Farben:** Es wurden Farbkombinationen verwendet die flimmerten, visuell anstrengende Farben wurden als Hintergrundfarbe für Texte gewählt, Unharmonische Farbkombinationen, übermäßiger Einsatz von Farben.
+* **Fehlendes raster:** Beim Ausrichten der Elemente wurde kein Raster verwendet, Elemente wirken dadurch wie zufällig platziert.
+* **Zu wenig Whitespace:** In der Gestaltung wurde zu wenig Whitespace verwendet, die gesamte Gestaltung ist dadurch unübersichtlich und wirk unruhig.
+* **Visuell anstrengende Tabellen:** Tabellen verwendeten mehr Trennlinien als nötig, verwendeten zu viele/unpassende Farben, es war schwer die Informationen aus der tablle zu entnehmen, es wurden Tabbeln verwendet wo keine nötig gewesen wären.
+* **Hierarchie im Text nicht deutlich:** Die Unterscheide zwischen verschiedenen Elementen waren zu gering, es wurde keine klare Hierarchie deutlich.
+* **Fehlerhafte Ausrichtung von Elementen:** Elemente wurden unsauber ausgerichtet
+* **Interaktive Elemente nicht deutlich:** Es wurde nicht deutlich, mit welchen Elementen der Benutzer interagieren kann und mit welchen nicht.
+* **Bilder gestreckt/gestaucht/verpixelt**
+* **Inkonsitente Größen:** Gleiche Elemente waren verscheiden groß
+* **Elementgrößen unverhältnismäßig:** Einige Elemente sind im Vergleich zu anderen Elementen unverhältnißmäßig zu klein/zu gro
+* **Zu wenig Kontrast im Text:** Text war wegen des Kontrastes schwer lesbar
+* **Boxes in Boxes:** Unnötiges Verwenden von Boxen
+* **Line Height zu groß/klein**
+* **Fehler im Textsatz:** Vor allem: Lücken im Blocksatz
+* **Rechtschreibfehler**
+* **Schlecht lesbare Font**
+* **Abstände im Text zu groß / zu klein**
+
 ## Was sind die Schwerpunkte des Tools?
 
