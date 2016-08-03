@@ -1,4 +1,4 @@
 In diesem Wiki finden sich Gedanken und Texte ohne Anspruch auf Vollständigkeit. Das Wiki dient mir zum festhalten von Ideen und Ergebnissen solange sie nicht in die tatsächliche Dokumentation übernommen wurden.
 
 ## Inhalt
-1. [MS1: Fehleranalyse](/Fehleranalyse)
+1. [MS1: Fehleranalyse](./Fehleranalyse)
