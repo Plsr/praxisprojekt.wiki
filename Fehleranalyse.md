@@ -50,3 +50,12 @@ Die nachfolgende List liefert einen Überblick über die aufgetretenen Fehle, in
 
 ## Was sind die Schwerpunkte des Tools?
 
+Auf basis dieser Fehler wurden folgende Schwerpunkte für das Projekt definiert:
+
+* Typographie
+* Layout
+* Struktur
+* Farben
+* Interaktive Elemente
+* Tabellen 
+* Bilder
