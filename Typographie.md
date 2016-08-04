@@ -10,6 +10,13 @@
 * UXPin Web Typography Checklist
 
 
+## Welche Fonts sind gut geeignet?
+
+### Serif vs Sans-Serif
+
+* [Keeping Your Readers' Eyes on the Screen: An Eye-Tracking Study Comparing Sans Serif and Serif Typefaces](http://www.tandfonline.com/doi/full/10.1080/15551390801914595) (Müsste bestellt werden)
+* [How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study](http://link.springer.com/chapter/10.1007/978-3-319-40355-7_55)
+
 
 ## Eine Schriftart finden (für später merken)
 
