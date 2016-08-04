@@ -27,4 +27,4 @@
 ## Bücher
 * [The Complete Manual of Typography: A Guide to Setting Perfect Type](http://dl.acm.org/citation.cfm?id=2049763)
 * [Human factors and typography for more readable programs](http://dl.acm.org/citation.cfm?id=67000)
-* [Type & Typography](https://books.google.de/books?hl=en&lr=&id=rs6gyb2hPF4C&oi=fnd&pg=PA10&dq=typography&ots=SJH9DdvysT&sig=OXsZKrLVkhqqZv3McpRilUWtJDo#v=onepage&q&f=false) (This one is actually accessible!
+* [Type & Typography](https://books.google.de/books?hl=en&lr=&id=rs6gyb2hPF4C&oi=fnd&pg=PA10&dq=typography&ots=SJH9DdvysT&sig=OXsZKrLVkhqqZv3McpRilUWtJDo#v=onepage&q&f=false) (This one is actually accessible!)
