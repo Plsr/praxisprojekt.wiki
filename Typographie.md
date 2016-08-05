@@ -17,6 +17,26 @@
 * [Keeping Your Readers' Eyes on the Screen: An Eye-Tracking Study Comparing Sans Serif and Serif Typefaces](http://www.tandfonline.com/doi/full/10.1080/15551390801914595) (Müsste bestellt werden)
 * [How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study](http://link.springer.com/chapter/10.1007/978-3-319-40355-7_55)
 
+#### Keeping Your Readers' Eyes on the Screen: An Eye-Tracking Study Comparing Sans Serif and Serif Typefaces
+
+```
+Josephson, S. (2008). Keeping your readers' eyes on the screen: An eye-tracking study comparing sans serif and serif typefaces. Visual communication quarterly, 15(1-2), 67-79.
+```
+
+Die Studie wurde mit 6 Teilnehmern durchgeführt. Die Teilnehmer sollten kurze Texte (~250 Zeichen) in verscheidenen Schriftaten lesen. Untersucht wurden die Schriftarten Times New Roman, Arial, Verdana und Georgia. Die Studie kam zu verschiedenen Ergebnissen: Zum Einen sind die Lesezeiten und Augenbewegungen bei serifenlosen Schriften besser, aber serifen sind nicht das einzig ausschlaggebende Argument. Auch spielt es eine Rolle, ob die Tester die Schriftart gut kannten (z.B. Times New Roman, die etwas schlechter als Verdana abschnitt) und ob die Schriftart speziell für Comupterbildschirme entwickelt wurde oder nicht (Verdana schnitt besser ab als Arial).
+
+
+#### How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study
+
+```
+Dogusoy, B., Cicek, F., & Cagiltay, K. (2016, July). How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study. In International Conference of Design, User Experience, and Usability (pp. 578-586). Springer International Publishing.
+```
+
+In der Studie wurden 10 Teilnehmer gebeten, fehler in Texten zu finden, die entweder in Serifer oder serifenloser Schriftart gesetzt waren. Die Texte waren jeweils sechs Seiten bzw 24 Zeilen lang (eine genaue Aussage über die Wortzahl liegt nicht vor). Die Studie kommt zu dem Ergebnis, dass Fehler im serifenlosen Text schneller gefunden wurden und auch der gesamte Text schneller gelesen wurde.
+
+
+#### Fazit
+Beide Studien kommen zu dem Ergbenis, dass serifenlose Schriftarten an Computerbildschirmen schneller gelsesen werden (auch wenn serife Schriftarten nicht per se unlesbar sind). Die Studien bilden verschiedene Längen von texten ab, leider ist die Teilnehmeranzahl in beiden Studien sehr gering.
 
 ## Eine Schriftart finden (für später merken)
 
