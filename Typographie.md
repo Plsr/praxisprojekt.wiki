@@ -43,6 +43,27 @@ In der Studie wurden 10 Teilnehmer gebeten, fehler in Texten zu finden, die entw
 #### Fazit
 Beide Studien kommen zu dem Ergbenis, dass serifenlose Schriftarten an Computerbildschirmen schneller gelsesen werden (auch wenn serife Schriftarten nicht per se unlesbar sind). Die Studien bilden verschiedene Längen von texten ab, leider ist die Teilnehmeranzahl in beiden Studien sehr gering.
 
+### Abdeckung von Fonts auf verschiedenen Betreibssystemen
+
+Quelle: [CSSFontStack](http://www.cssfontstack.com/)
+
+#### Sans-Serif
+* Arial (Win: 99.84%, MacOS: 98.74%)
+* Tahoma (Win: 99.95%, MacOS: 91.71%)
+* TrebuchetMS(99.67%, MacOS: 97.12%)
+* Verdana (Win: 99.84%, MacOS: 99.1%)
+
+#### Serif
+* Georgia (Win: 99.4%, MacOS: 97.48%)
+* Palatino (Win: 99.29%, MacOS: 86.13%)
+* Times New Roman (Win: 99.67%, MacOS: 97.48%)
+
+#### Monospace
+* Courier New (Win: 99.73%, MacOS: 95.68%)
+
+#### Fazit
+Für die meisten Anwendungsfälle kann eine dieser Schriftarten verwendet werden. Alle dieser Schriftarten sind auf beiden großen Betriebssystemen (Windows und MacOS) hinreichend abgedeckt. Sollten keine dieser Schriftarten funktionieren können kostenlose Fonts von Google Fonts verwendet werden. Hier muss aber ein Hinweis auf die Einbindung erfolgen (grade bei PDF-Dateien).
+
 ## Eine Schriftart finden (für später merken)
 
 * [So you need a Typeface](https://inspirationlab.files.wordpress.com/2010/04/infographiclarge_v2.png)
