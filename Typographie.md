@@ -52,6 +52,7 @@ Quelle: [CSSFontStack](http://www.cssfontstack.com/)
 * Tahoma (Win: 99.95%, MacOS: 91.71%)
 * TrebuchetMS(99.67%, MacOS: 97.12%)
 * Verdana (Win: 99.84%, MacOS: 99.1%)
+* Fira Sans ([Google Fonts](https://www.google.com/fonts/specimen/Fira+Sans))
 
 #### Serif
 * Georgia (Win: 99.4%, MacOS: 97.48%)
@@ -60,9 +61,12 @@ Quelle: [CSSFontStack](http://www.cssfontstack.com/)
 
 #### Monospace
 * Courier New (Win: 99.73%, MacOS: 95.68%)
+* Source Code Pro ([SIL Open Font License](https://github.com/adobe-fonts/source-code-pro)
+
+
 
 #### Fazit
-Für die meisten Anwendungsfälle kann eine dieser Schriftarten verwendet werden. Alle dieser Schriftarten sind auf beiden großen Betriebssystemen (Windows und MacOS) hinreichend abgedeckt. Sollten keine dieser Schriftarten funktionieren können kostenlose Fonts von Google Fonts verwendet werden. Hier muss aber ein Hinweis auf die Einbindung erfolgen (grade bei PDF-Dateien).
+Für die meisten Anwendungsfälle kann eine dieser Schriftarten verwendet werden. Alle dieser Schriftarten sind auf beiden großen Betriebssystemen (Windows und MacOS) hinreichend abgedeckt. Sollten keine dieser Schriftarten funktionieren können kostenlose Fonts von z.B. Google Fonts verwendet werden. Hier muss aber ein Hinweis auf die Einbindung erfolgen (grade bei PDF-Dateien).
 
 ## Eine Schriftart finden (für später merken)
 
