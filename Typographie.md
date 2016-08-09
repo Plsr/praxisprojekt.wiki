@@ -87,13 +87,13 @@ Aus den verschiedenen Ressourcen wurden Folgende Richtlinien formuliert:
 Mit den verschiedenen Schriftschnitten einer Schriftfamilie (Bold, Italic, Light, ...) können in der Regel genügend Kontraste erzeugt werden. Mit dieser mehtode ist man auf jeden Fall auf der sicheren Seite und muss sich wenig Gedanken um die Zusammensetzung von SChriften machen.
 
 #### Wenn man zwingend mischen muss
-**Auf ausreichend Kontrast achten**  
+##### Auf ausreichend Kontrast achten  
 Muss man zwingend Schriftarten mischen sollten diese sich deutlich genug unterscheiden um klar zu kommunizieren, dass hier (bewusst) zwei verscheidene Schriftarten genutzt wurden.
 
-**Serife und Serifenlose Schriftarten**  
+##### Serife und Serifenlose Schriftarten  
 Serife und serifenlose Schriftaerten weisen in der Regel einen ausreichenden Kontrast auf und können daher recht einfach kombiniert werden.
 
-**Schriftarten sollten die gleiche x-höhe haben**  
+##### Schriftarten sollten die gleiche x-höhe haben
 Die verwendeten Fonts sollten die gleiche x-Höhe haben um ein hermonisches Bild zu erzeugen. 
 
 
