@@ -68,6 +68,36 @@ Quelle: [CSSFontStack](http://www.cssfontstack.com/)
 #### Fazit
 Für die meisten Anwendungsfälle kann eine dieser Schriftarten verwendet werden. Alle dieser Schriftarten sind auf beiden großen Betriebssystemen (Windows und MacOS) hinreichend abgedeckt. Sollten keine dieser Schriftarten funktionieren können kostenlose Fonts von z.B. Google Fonts verwendet werden. Hier muss aber ein Hinweis auf die Einbindung erfolgen (grade bei PDF-Dateien).
 
+### Fonts mixen
+
+Generell ist es schwierig zu diesem Thema etwas wissenschaftlich fundiertes zu finden, da das ganze Thema sehr stark von subjektiver Beurteilung und Wahrnehmung von Harmonie abhängt. Generell ist aber der Ratschlage von Ellen Lupton eine gute Richtlinie:  
+> Combining typefaces is like making a salad. Start with a small number of elements representing different colors, tastes, and textures.
+(Lupton, E. (2014). Thinking with type. Chronicle Books.)  
+
+Einige, konkretere Richtlinien konnten aus verschiedenen Web-Ressourcen gefunden werden. Ein Auszug der Quellen:  
+* [typogui.de](http://www.typogui.de/)
+* [10 Golden Rules You Should Live By When Combining Fonts: Tips From a Designer](https://designschool.canva.com/blog/combining-fonts-10-must-know-tips-from-a-designer/)
+* [Mixing Typefaces](http://www.as8.it/handouts/mixing-typefaces_U&lc1992.pdf)
+* [Best Practices of Combining Typefaces](https://www.smashingmagazine.com/2010/11/best-practices-of-combining-typefaces/)
+* [EIGHT TIPS FOR COMBINING TYPEFACES](http://create.adobe.com/2013/12/1/eight_tips_for_combining_typefaces.html)
+
+Aus den verschiedenen Ressourcen wurden Folgende Richtlinien formuliert:
+
+#### Wenn möglich: Keine Typefaces mischen
+Mit den verschiedenen Schriftschnitten einer Schriftfamilie (Bold, Italic, Light, ...) können in der Regel genügend Kontraste erzeugt werden. Mit dieser mehtode ist man auf jeden Fall auf der sicheren Seite und muss sich wenig Gedanken um die Zusammensetzung von SChriften machen.
+
+#### Wenn man zwingend mischen muss
+**Auf ausreichend Kontrast achten**  
+Muss man zwingend Schriftarten mischen sollten diese sich deutlich genug unterscheiden um klar zu kommunizieren, dass hier (bewusst) zwei verscheidene Schriftarten genutzt wurden.
+
+**Serife und Serifenlose Schriftarten**  
+Serife und serifenlose Schriftaerten weisen in der Regel einen ausreichenden Kontrast auf und können daher recht einfach kombiniert werden.
+
+**Schriftarten sollten die gleiche x-höhe haben**  
+Die verwendeten Fonts sollten die gleiche x-Höhe haben um ein hermonisches Bild zu erzeugen. 
+
+
+
 ## Eine Schriftart finden (für später merken)
 
 * [So you need a Typeface](https://inspirationlab.files.wordpress.com/2010/04/infographiclarge_v2.png)
@@ -78,6 +108,7 @@ Für die meisten Anwendungsfälle kann eine dieser Schriftarten verwendet werden
 
 * Müssen grundlegende Typographische Begriffe erklärt werden?
 	* Untescheid zwischen pt und px?
+	* Font und Typeface?
 * Ressourcen, um Fonts zu finden (z.B. Google Fonts)
 * Serif vs Sans-Serif
 
