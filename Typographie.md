@@ -99,16 +99,31 @@ Die verwendeten Fonts sollten die gleiche x-Höhe haben um ein hermonisches Bild
 ## Font Sizes
 
 ```
-Entnommen aus dem Expose, in dem das Thema Text auch schon behandelt wurde.
+Teilweise aus dem Expose entnommen, in dem das Thema Text auch schon behandelt wurde.
 ```
 
 Für digitale Medien gibt es aufgrund der variablen Ausgabegeräte, besonders im Bezug auf Bildschirmgröße und Aufloösung keine absolute Regel für Schriftgößen. Runk [Run11, S. 193] spricht eine Empfehlung von 14px bis 16px aus, die zumindest auf Displays ab 15 Zoll solide Werte zur Orientierung darstellen.  
 [Typogui.de](http://www.typogui.de/) empfiehlt größen von 14px - 24px för Bildschirme und 9-12 point für gedruckte Materialien:
 > For print, a comfortable font size is 9–12 point, whereas for the screen it is between 14–24 pixels, depending on the typeface you choose.
 
+### Headlines & Body Text
+Hierfür gibt es keine eindeutigen Regeln, die größe von Headlines muss subjektiv und entsprechend des Artefaktes und dessen Einsatzgebiet gefunden werden. Aufgabe des Tools wäre es hier, eine Empfehlung auszusprechen, auf dessen Grundlage eine gute Hierarchie in Textelenemten erstellt werden kann.  
+Natürlich muss diese Empfehlung in einer Weise auf Mathematik basieren, wenn sie automatisch erstellt werden soll. Die bekannte Variable in der Gleichung wäre die Größe des Body-Textes, gefunde erden muss ein angemessener Multiplikator um auf eine angemessene Größe der Headlines zu kommen. Auch variabel wären die Anzahl der verscheidenen Headline, die benötigt werden.
+
+**Mögliche Ansätze für ein Verhältnis:**  
+* Der goldene Schnitt
+* Klassicher Buchdruck / Schreibmaschinen ('The typographic Scale')
+* Findings from surveys
+
 **Hier fehlt noch:**  
 * Wie verhalten sich Elemente bezüglich ihrer Größe zueinander, also z.B. Body-Text zu Headline?
 * Empfohlene Größen für Print
+* Andere Möglichkeiten als die Größe, um Headlines von einander abzugrenzen?
+
+**Quellen**  
+* [Typographic Design Patterns and Best Practices](https://www.smashingmagazine.com/2009/08/typographic-design-survey-best-practices-from-the-best-blogs/)
+* [The Typographic Scale](http://retinart.net/typography/typographicscale/)
+
 
 
 
