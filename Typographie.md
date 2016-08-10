@@ -20,8 +20,8 @@
 #### Keeping Your Readers' Eyes on the Screen: An Eye-Tracking Study Comparing Sans Serif and Serif Typefaces
 
 ```
-Josephson, S. (2008). 
-Keeping your readers' eyes on the screen: An eye-tracking study comparing sans serif and serif typefaces. 
+Josephson, S. (2008).
+Keeping your readers' eyes on the screen: An eye-tracking study comparing sans serif and serif typefaces.
 Visual communication quarterly, 15(1-2), 67-79.
 ```
 
@@ -31,9 +31,9 @@ Die Studie wurde mit 6 Teilnehmern durchgeführt. Die Teilnehmer sollten kurze T
 #### How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study
 
 ```
-Dogusoy, B., Cicek, F., & Cagiltay, K. (2016, July). 
-How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study. 
-In International Conference of Design, User Experience, and Usability (pp. 578-586). 
+Dogusoy, B., Cicek, F., & Cagiltay, K. (2016, July).
+How Serif and Sans Serif Typefaces Influence Reading on Screen: An Eye Tracking Study.
+In International Conference of Design, User Experience, and Usability (pp. 578-586).
 Springer International Publishing.
 ```
 
@@ -94,8 +94,31 @@ Muss man zwingend Schriftarten mischen sollten diese sich deutlich genug untersc
 Serife und serifenlose Schriftaerten weisen in der Regel einen ausreichenden Kontrast auf und können daher recht einfach kombiniert werden.
 
 ##### Schriftarten sollten die gleiche x-höhe haben
-Die verwendeten Fonts sollten die gleiche x-Höhe haben um ein hermonisches Bild zu erzeugen. 
+Die verwendeten Fonts sollten die gleiche x-Höhe haben um ein hermonisches Bild zu erzeugen.
 
+## Font Sizes
+
+```
+Entnommen aus dem Expose, in dem das Thema Text auch schon behandelt wurde.
+```
+
+Für digitale Medien gibt es aufgrund der variablen Ausgabegeräte, besonders im Bezug auf Bildschirmgröße und Aufloösung keine absolute Regel für Schriftgößen. Runk [Run11, S. 193] spricht eine Empfehlung von 14px bis 16px aus, die zumindest auf Displays ab 15 Zoll solide Werte zur Orientierung darstellen.  
+[Typogui.de](http://www.typogui.de/) empfiehlt größen von 14px - 24px för Bildschirme und 9-12 point für gedruckte Materialien:
+> For print, a comfortable font size is 9–12 point, whereas for the screen it is between 14–24 pixels, depending on the typeface you choose.
+
+**Hier fehlt noch:**  
+* Wie verhalten sich Elemente bezüglich ihrer Größe zueinander, also z.B. Body-Text zu Headline?
+* Empfohlene Größen für Print
+
+
+
+## Line Height
+
+Für Zeilenabstand und -länge lassen sich hingegen genauere Werte finden. Im Print-Bereich wird ein Zeilenabstand von 120% [Run11, S. 150] als optimal angesehen, das W3C empfiehlt, mit Blick auf Menschen mit Sehbehinderungen, einen Zeilenabstand von 150% bis 200% [W3C]. Für die Zeilenlänge legen Studien 65 - 75 CPL (Characters per Line) nahe [BFH02], die einen guten Lesefluss ermöglicht, ohne die Suche nach dem Anfang der nächsten Zeile zu kompliziert zu machen.  
+**Eine Empfehlung im Tool könnte also bei 120% - 140% Line Height liegen**
+
+**Hier fehlt noch:**  
+* Wie viele Wörter sind das in etwa in einer Zeile?
 
 
 ## Eine Schriftart finden (für später merken)
