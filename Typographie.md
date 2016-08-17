@@ -115,10 +115,81 @@ Natürlich muss diese Empfehlung in einer Weise auf Mathematik basieren, wenn si
 * Klassicher Buchdruck / Schreibmaschinen ('The typographic Scale')
 * Findings from surveys
 
-**Hier fehlt noch:**  
-* Wie verhalten sich Elemente bezüglich ihrer Größe zueinander, also z.B. Body-Text zu Headline?
-* Empfohlene Größen für Print
-* Andere Möglichkeiten als die Größe, um Headlines von einander abzugrenzen?
+#### Der goldene Schnitt & Typograpic Scale
+```
+Livio, M. (2003).
+The golden ratio (p. 4).
+Aryeh Nir Publishers Limited.
+```
+Laut Livio lässt sich der goldene Schnitt mit der Zahl 1.61803 annähern. Der einfachheit halber wird im Folgenden 1.62 verwendet. Ausgehend vom Body-Text kann nun die Überschriftengröße berechnet werden:  
+
+```
+Body: 14px
+Headline: 14 * 1.62 = 22.68px
+```
+
+22.68px als Schriftgröße ist nicht sehr schön. Der erste Ansatz wäre, die Schriftgröße zu runden, was hier zu einer Größe von 23px führen würde. Diese Größe ist besser geeignet, als eine gebrochene Zahl, aber dennoch nicht sehr verbreitet.  
+Der zweite Ansatz wäre es, einen Maßstab zu verwenden, an dem man sich orientieren kann. Hier kommt die Typographic Scale ins Gedächtnis, die den Folgenden Maßstab bietet:
+
+```
+6
+7
+8
+9
+10
+11
+12
+14
+16
+18
+21
+24
+36
+48
+60
+72
+```
+
+Unser Wert liegt also zwischen 21px und 24px. Da er näher an 24px liegt wird hier dieser Wert gewählt. Da Folgende Bild zeigt einen in 14px gesetzten Text mit einer 24px Überschrift. Hier scheint also eine angemessene Methode zur Berechnung gefunden zu sein.
+
+![Golden Ration and Typographic scale in action](https://github.com/Plsr/praxisprojekt/blob/master/images/typography/Proof-Golden-Ratio.png?raw=true)
+
+Hier besteht allerdings das Problem, dass sich die Überschriftengröße bis zu einer Body-Größe von 21px nicht ändern würde.
+
+```
+14px * 1.62 = 22,68px => 24px
+16px * 1,62 = 25,92px => 24px
+18px * 1,62 = 29,16px => 24px
+21px * 1,62 = 34,02px => 36px
+```
+
+Um hier trotzdem auf angemessene Größen zu kommen, wird ein weiterer Wert eingeführt, der zum Multiplikator der goldenen Schnittes addiert wird. Dieser Wert errechnet sich aus der Abweichiung der Body-Größe von 14px geteilt durch 10. Da obige Beispiel sähe mit den angepassten Werten also wie folgt aus:
+
+```
+14px * 1.62 = 22,68px => 24px
+16px * (1,62 + 0,2) = 29,12px => 24px
+18px * (1,62 + 0,4) = 36,36px => 36px
+21px * (1,62 + 0,7) = 48,72px => 48px
+```
+
+Das folgende Bild zeigt einen Text in 18px Größe mit einer Überschrift der Größe 36px und einer zwischenüberschrift der Größe 24px.
+
+![Adjusted Numbers](https://github.com/Plsr/praxisprojekt/blob/master/images/typography/Proof-Adjusted.png?raw=true)
+
+Das komplette Set sähe wie folgt aus:
+
+```
+H1: 36px
+H2: 24px
+H3: 21px Bold
+Body: 18px
+```
+
+Sollte eine weitere Überschrift benötig werden, muss das gesamte Set um einen SChritt in der Typographic Scale nach oben verschoben werden.
+
+
+#### Fazit
+Es wurde ein verwendbarer Ansatz zur Berechnung von Größen gefunden. Dieser Ansatz liefert nur Richtwerte und muss ggf. angepasst werden, sollte jedoch in den meisten Situationen auch direkt verwendbar sein. Bei Meiden wie z.B. Plakaten kann er unter Umständen nicht angewendet werden.
 
 **Quellen**  
 * [Typographic Design Patterns and Best Practices](https://www.smashingmagazine.com/2009/08/typographic-design-survey-best-practices-from-the-best-blogs/)
