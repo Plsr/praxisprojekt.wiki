@@ -196,12 +196,22 @@ Es wurde ein verwendbarer Ansatz zur Berechnung von Größen gefunden. Dieser An
 * [The Typographic Scale](http://retinart.net/typography/typographicscale/)
 
 
+##Abstände im Text
+Zwischen zwei Absätzen sollte die Hälfte des Zeilenabstandes liegen. Headins und Subheadings sollten ein Vielfaches des Zeileabstandes als Abstände haben. Außerdem sollte nach oben mehr Platz sein als nach unten. Eine Beispielrechnung könnte wie folgt aussehen:  
 
+```
+Body: 14px
+Line Height: 14px * 140% = 19,6 ~ 20px
+Paragraph-Margin: 10px
+```
+
+**Quellen**  
+* [The Typographic Scale](http://retinart.net/typography/typographicscale/)
 
 ## Line Height
 
 Für Zeilenabstand und -länge lassen sich hingegen genauere Werte finden. Im Print-Bereich wird ein Zeilenabstand von 120% [Run11, S. 150] als optimal angesehen, das W3C empfiehlt, mit Blick auf Menschen mit Sehbehinderungen, einen Zeilenabstand von 150% bis 200% [W3C]. Für die Zeilenlänge legen Studien 65 - 75 CPL (Characters per Line) nahe [BFH02], die einen guten Lesefluss ermöglicht, ohne die Suche nach dem Anfang der nächsten Zeile zu kompliziert zu machen.  
-**Eine Empfehlung im Tool könnte also bei 120% - 140% Line Height liegen**
+**Eine Empfehlung im Tool könnte also bei 120% - 140% Line Height liegen.** Hierbei sollte aber automatisch auf eine ganze Zahl gerundet werden.
 
 **Hier fehlt noch:**  
 * Wie viele Wörter sind das in etwa in einer Zeile?
