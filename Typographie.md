@@ -197,13 +197,21 @@ Es wurde ein verwendbarer Ansatz zur Berechnung von Größen gefunden. Dieser An
 
 
 ##Abstände im Text
-Zwischen zwei Absätzen sollte die Hälfte des Zeilenabstandes liegen. Headins und Subheadings sollten ein Vielfaches des Zeileabstandes als Abstände haben. Außerdem sollte nach oben mehr Platz sein als nach unten. Eine Beispielrechnung könnte wie folgt aussehen:  
+Zwischen zwei Absätzen sollte mindestens die Hälfte des Zeilenabstandes liegen. Headins und Subheadings sollten ein Vielfaches des Zeileabstandes als Abstände haben. Außerdem sollte nach oben mehr Platz sein als nach unten. Eine Beispielrechnung könnte wie folgt aussehen:  
 
 ```
 Body: 14px
 Line Height: 14px * 140% = 19,6 ~ 20px
-Paragraph-Margin: 10px
+Paragraph-Margin: 20px (LH * 1)
+H1: 24px, Top 50px, Bottom 10px (LH * 3)
+H2: 21px, Top 50px, Bottom 10px (LH * 3)
+H3: 18px Bold, Top 30px, Bottom 10px (LH * 2)
 ```
+
+Das nachfolgende Bild zeigt einen mit diesen Abständen gesetzten Text:  
+![Spacing](https://github.com/Plsr/praxisprojekt/blob/master/images/typography/Spacing.png?raw=true)
+
+Hier ist erwähnenswert, dass der Großteil aller Programme diese Abstände auch automatisch setzen kann, wenn die entesprechenden Elemente auch korrekt ausgezeichnet werden. Wann immer möglich sollte dem Nutzer also zu dieser methode geraten werden, um die anzahl von möglichen Fehlerquellen so gering wie möglich zu halten.
 
 **Quellen**  
 * [The Typographic Scale](http://retinart.net/typography/typographicscale/)
