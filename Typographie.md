@@ -225,6 +225,12 @@ Für Zeilenabstand und -länge lassen sich hingegen genauere Werte finden. Im Pr
 * Wie viele Wörter sind das in etwa in einer Zeile?
 
 
+## Kontrast
+
+Auch der Kontrast des Textes spielt für seine Lesbarkeit eine große Rolle. Zunächst sollte dem Nutzer nahe gelegt werden, dass große Textabschnitte nicht vor einem Farbingen Hintergrund stehen sollten. Der einfachste Weg wäre hier, schwarzen Text auf einem weissen Hintergrund zu positionieren. Auch die umgekehrte Zusammensetzung (also Schwarzer Hintergrund und Weißer Text) als eine Art "Nightmode" ist ohne Probleme umsetzbar.  
+Sollte es dennoch unumgänglich sein, Text auf Farbe zu positionieren, muss dessen Kontrast überprüft werden. Hiezu bietet sich [dieses Projekt](https://github.com/LeaVerou/contrast-ratio) an, dass unter der MIT-Lizenz veröffentlicht ist.
+
+
 ## Eine Schriftart finden (für später merken)
 
 * [So you need a Typeface](https://inspirationlab.files.wordpress.com/2010/04/infographiclarge_v2.png)
