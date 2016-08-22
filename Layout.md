@@ -50,6 +50,12 @@ Sehr flexibel und anpassbar, allerdings nur, wenn es im Web verwendet wird, einb
 **Output:** Website.
 
 
+## Grid Systems auf nativen Plattformen
+
+### Herleitung
+Zunächst soll hier spezifiziert werden, was mit "nativen plattformen" gemeint ist. Generell beschreibt der Begriff jede Art von Betriebssystem. Im Rahmen dieses Projektes soll er jedoch die Mobilen Plattformen beschreiben und hier auch nur die größten: iOS und Android. Im Hochschulkontext spielt vor allem das Betreibssytem Android eine große Rolle, das dieses in vielen Fächern verwendet wird.  
+Dieser Abschnitt beschäftigt sich damit, ob und in welcher Form in diesen Bereich Grid Systems oder andere Vorgaben zum Layout spezifiziert sind.
+
 ## ToDo
 * [ ] Wissenschaftliche Wichtigkeit belegen?
 * [ ] Generell erklären, was ein Grid ist?
