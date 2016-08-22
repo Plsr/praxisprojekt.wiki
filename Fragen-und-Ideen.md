@@ -16,3 +16,4 @@ Eine lose Sammlung von noch zu klärenden Fragen und vielversprechenden Ideen
 ## Aufbau
 
 * Am Anfang sollte der User spezifizieren, für welches Medium er gestaltet und wie das Artefakt genutzt wird (also z.B. wird das Artefakt in gedruckter Form genutzt?)
+  * Das würde Einfluss auf verschiedene Einstellung haben, z.B. im Bereich Typografie und Grids
