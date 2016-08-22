@@ -244,6 +244,7 @@ Sollte es dennoch unumgänglich sein, Text auf Farbe zu positionieren, muss dess
 	* Font und Typeface?
 * Ressourcen, um Fonts zu finden (z.B. Google Fonts)
 * Serif vs Sans-Serif
+* Je nach Plattform ist schon eine oder mehrere Fonts in den Guidelines vorgegeben
 
 ## Bücher
 * [The Complete Manual of Typography: A Guide to Setting Perfect Type](http://dl.acm.org/citation.cfm?id=2049763)
