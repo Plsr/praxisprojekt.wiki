@@ -65,6 +65,11 @@ Grid Systems für iOS sind nicht sehr verbreitet, wenn überhaupt werden sie von
 Hier sollte das Storyboard genannt werden, das in Xcode integriert ist. Hier sind alle UI-Elemente von iOS vorhanden und durch die eingebauten Hilfslinien können diese auch zuverlässig gesetzt werden.  
 Das Tool sollte auf diesen Zustand hinweisen und maximal noch einige wichtige Punkte aus den Human Interface Guidelines wiederholen.
 
+### Android
+Für Android gesteltet sich das finden von layouts generll als schwieriger, da der in Android Studio inkludierte Visuelle Editor deutlich weniger intuitiv ist als bei Xcode. Das Interface wird hier außerdem deutlich häufiger in Code-Form (XML) geschrieben, als durch einen visuellen Editor erzeugt. Die Fehleranfälligkeit ist daher besonders hoch.  
+In den [Material Design Guidelines](https://material.google.com/layout/metrics-keylines.html#metrics-keylines-baseline-grids) wird generell ein 8dp Square Grid verwendet. Das heißt, der Abstand von allen Elementen nach außen beträgt mindestens 8dp. Für alle UI-Elemente sind jedoch auch andere Abstände ineinander angegeben, auf die verwiesen werden sollte.  
+Für alle Elemente und Endgeräte sind Illustrator-Vorlagen vorhanden. Wie nützlich diese für die Zielgruppe dieses Tools sind, muss noch validiert werden.
+
 ### ToDo
 * [ ] Maximale anzahl an Collumns schon vorher festlegen
 * [ ] Grid System muss im Einklang mit den jeweiligen Guidelines stehen
