@@ -74,6 +74,40 @@ Für alle Elemente und Endgeräte sind Illustrator-Vorlagen vorhanden. Wie nütz
 * [ ] Maximale anzahl an Collumns schon vorher festlegen
 * [ ] Grid System muss im Einklang mit den jeweiligen Guidelines stehen
 
+
+## Grid Systems für Print
+
+### Herleitung
+Generell sind Grid Systeme auch im Print-Bereich sehr verbreite und finden dort sogar ihren Ursprung. Sie unterscheiden sich aber durchaus von Grid-Systemen, wie man sie im Web-Bereich verwendet, als Beispiel wäre hier der Satzspiegel zu nennen, der in seiner Funktion auch ein Grid-System ist.  
+Welche Grid-Systems vorgeschalgen werden sollten hangt hier aber auch stark von der verwendeten Software ab, so ist in Adobe Illustartor ein Grid-System expliziter dargestellt als beispielsweise in Microsoft Word. Es stellt sich also die Frage, ob explizite Systeme empfohlen werden sollen oder nur generelle Richtlinien und Tipps gegeben werden sollten.
+
+### Mögliche Grids
+Es sollte mindestens darauf geachtet werden, dass der Außenabstand zu allen Seiten konsistent ist (die meisten Textsatz-Programme mach das auch automatisch). Weiterhin kann eine Anzahl an Columns erstellt werden, wie viele davon sinnvoll sind hängt von der Größe ab, für die gestaltet werden soll (diese müsste bekannt sein).
+
+### Berechnungen
+Die simpelste mögliche Berechnung bezieht sich auf die gesamte Breite es Dokumentes (unter Umstände muss hier die Breite durch die kürzeste Kante ersetzt werden). Angenommen, wir gestalten für ein DIN A4 Blatt mit einer Breite von 595px wäre die folgende Berechnung möglich:  
+```
+Kürzeste Kante: 595px
+Ansatz: 595px / 10 = 59,5
+Runden zum nächsten ganzen Zehner: 60px
+```
+Der Außenabstand würde also 60px betragen. Das folgende Bild zeigt ein DIN A4 Dokument mit den errechneten Abständen:  
+![60px Margin](https://github.com/Plsr/praxisprojekt/blob/master/images/layout/A4%201%20Col.png?raw=true)  
+Sollte ein layout mit mehr als einer Spalte gewünscht sein, kann der Abstand zwischen ihnen ebenfalls über den errechneten Außenabstand errechent werden:  
+```
+Errechneter Außenabstand: 60px
+Innernabstand: 60px / 2 = 30px
+```
+Das folgende Bild zeigt einen zweispaltigen Text mit den errechenten Abständen (außen und innen):  
+![2 Columns](https://github.com/Plsr/praxisprojekt/blob/master/images/layout/A4%202%20Col.png?raw=true)
+
+Als erste Ansatz scheint diese Rechnung recht gut zu funktionieren.
+
+### ToDo
+* [ ] Reicht schon eine Empfehlung, dass alles am Rand aligned sein sollte?
+* [ ] Gibt es (änhlich wie bei Briefen) DIN-Normen, nach denen man sich richten kann?
+* [ ] Berechnungsgrundlage für Abstände?
+
 ## ToDo
 * [ ] Wissenschaftliche Wichtigkeit belegen?
 * [ ] Generell erklären, was ein Grid ist?
