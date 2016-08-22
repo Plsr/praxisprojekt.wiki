@@ -52,6 +52,10 @@ Sehr flexibel und anpassbar, allerdings nur, wenn es im Web verwendet wird, einb
 
 ## Grid Systems auf nativen Plattformen
 
+### Ressourcen
+* [iOS Human Interface Design Guidelines](https://developer.apple.com/ios/human-interface-guidelines/)
+* [Material Design Guidelines](https://material.google.com/)
+
 ### Herleitung
 Zunächst soll hier spezifiziert werden, was mit "nativen plattformen" gemeint ist. Generell beschreibt der Begriff jede Art von Betriebssystem. Im Rahmen dieses Projektes soll er jedoch die Mobilen Plattformen beschreiben und hier auch nur die größten: iOS und Android. Im Hochschulkontext spielt vor allem das Betreibssytem Android eine große Rolle, das dieses in vielen Fächern verwendet wird.  
 Dieser Abschnitt beschäftigt sich damit, ob und in welcher Form in diesen Bereich Grid Systems oder andere Vorgaben zum Layout spezifiziert sind.
