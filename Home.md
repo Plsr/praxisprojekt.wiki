@@ -3,4 +3,4 @@ In diesem Wiki finden sich Gedanken und Texte ohne Anspruch auf Vollständigkeit
 ## Inhalt
 1. [MS1: Fehleranalyse](./Fehleranalyse)
 2. [MS2: Typographie](./Typographie)
-3. [MS3: Grid Systems](./grid-systems)
+3. [MS3: Layout](./layout)
