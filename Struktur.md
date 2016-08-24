@@ -3,3 +3,8 @@
 * [Whitespace](http://alistapart.com/article/whitespace)
 * [Why White Space Is Crucial To UX Design](http://www.fastcodesign.com/3046656/why-white-space-is-crucial-to-ux-design)
 * [Using White Space (or Negative Space) in Your Designs](http://webdesign.tutsplus.com/articles/using-white-space-or-negative-space-in-your-designs--webdesign-3401)
+
+## Herleitung
+Anders als noch bei der Typographie oder beim Layout bewegen wir uns im Bereich der Struktur sehr weit von generell anwendbaren Regeln weg (auch wenn diese schon bei den genannten vorhergehenden Gebieten nicht absolut zu finden sind). Die Fragen, die sich in diesem Kapitel stellen sind also  
+1. Gibt es überhaupt mathematische Grundlagen, die hier genutzt werden können?
+2. Wie werden die Inhalte so vermittelt, dass sie zum Einen universal anwendbar, zum Anderen aber auch so konkret wie möglich sind?
