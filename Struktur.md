@@ -13,4 +13,7 @@ Anders als noch bei der Typographie oder beim Layout bewegen wir uns im Bereich 
 Dasa wichtigste Konzept in diesem Zusammenhang ist das des Whitespaces. Weiterhin solle hier auch des Gesetz der Nähe mit eingebracht werden. Zunächst sollte definiert werden, was Whitespace ist und warum man mit Whitespace arbeiten sollte.  
 Hier ist es schwer, absolute mathematische Regeln zu finden, die man in jedem Fall anwenden kann. Jedoch sollten sich restriktionen finden lassen, an denen sich der Nutzer später orientieren kann.  
 Die ersten Einsätze von Whitespace haben wir bereits bei der Typographier erlebt. generell macht ein Vorgehen "von innen nach außen" hier Sinn. So sollten zunächste Abstände von einzelnen Elementen festgelegt werden. Eine Menge dieser Elemente kann dann später zu einer Gruppe zusammengefasst werden (hier kommt das Gesetz der Nähe ins Spiel) und auch dieser Gruppe können wieder Abstände zugewiesen werden. So lässt sich die Struktur der gesamten Seite zumindest in einem gewissen festgelegtem Rahmen bestimmen.  
-Auch hier werden am Ende keine Meisterwerke heraus kommen, aber zumindest eine gewisse Grundqualität in der Struktur kann garantiert werden.
+Auch hier werden am Ende keine Meisterwerke heraus kommen, aber zumindest eine gewisse Grundqualität in der Struktur kann garantiert werden. Besonderes Augenmerk sollte hier auch darauf gelget werden, dass die Abstände konsistent sind.
+
+## ToDo
+* [ ] Gibt es schon Frameworks, die mir diese Aufgabe abnehmen könnten? (z.B. Bootstrap)
