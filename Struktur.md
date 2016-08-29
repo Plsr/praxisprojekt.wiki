@@ -15,5 +15,15 @@ Hier ist es schwer, absolute mathematische Regeln zu finden, die man in jedem Fa
 Die ersten Einsätze von Whitespace haben wir bereits bei der Typographier erlebt. generell macht ein Vorgehen "von innen nach außen" hier Sinn. So sollten zunächste Abstände von einzelnen Elementen festgelegt werden. Eine Menge dieser Elemente kann dann später zu einer Gruppe zusammengefasst werden (hier kommt das Gesetz der Nähe ins Spiel) und auch dieser Gruppe können wieder Abstände zugewiesen werden. So lässt sich die Struktur der gesamten Seite zumindest in einem gewissen festgelegtem Rahmen bestimmen.  
 Auch hier werden am Ende keine Meisterwerke heraus kommen, aber zumindest eine gewisse Grundqualität in der Struktur kann garantiert werden. Besonderes Augenmerk sollte hier auch darauf gelget werden, dass die Abstände konsistent sind.
 
+### Was ist Whitespace?
+Whitespace (oder auch "negative space") ist leerer Raum. Alex J. White beschreibt ihn wie folgt:  
+>The single most overlooked element in visual design is emptiness. The lack of attention it receives explains the abundance of ugly and unread design. [...]
+Design elements are always viewed in relation to their surroundings. Emptiness in two-dimensional design is called white space and lies behind the type and imagery. But it is more than just the background of a design, for if a design's background alone were properly constructed, the overall design would immediately double in clarity and usefulness. Thus, when it is used intriguingly, white space becomes foreground. The emptiness becomes a positive shape and the positive and negative areas become intricately linked.
+
+([White, Alex W. The Elements of Graphic Design. Skyhorse Publishing, Inc., 2013.](https://books.google.de/books?hl=en&lr=&id=joIJODoTT4UC&oi=fnd&pg=PT8&ots=VF1F6Ecmho&sig=XYzewf-XJZyKgcYX_-F80js76JI#v=onepage&q&f=false))
+
+Whitespace ist also kein Raum, den es noch zu füllen gilt sondern bewusst leer gelassener Raum, dessen Aufgabe es ist, Elemente in ihrer Wichtigkeit zu unterstützen. Eine Faustregel ist dabei, dass Elemente, um die herum mehr Whitespace liegt wichtiger sind (vgl. Überschriften in der Typographie). Generell wirken Gestaltungen mit mehr Whitespace auch wertiger.  
+Hauptaugenmerk in diesem Projekt sollte aber darauf liegen, den Whitespace auf ein mindestmaß zu bringen um eine angenehme visuelle Gestaltung zu erhalten.
+
 ## ToDo
 * [ ] Gibt es schon Frameworks, die mir diese Aufgabe abnehmen könnten? (z.B. Bootstrap)
