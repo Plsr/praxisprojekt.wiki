@@ -51,7 +51,7 @@ Die Wahrgenommene Helligkeit einer Farbe.
 TODO:
 [ ] Liste von Tools
     [ ] Colourlovers nochmal checken
-    [ ] Gibt es Open Source Lösungen?
+    [x] Gibt es Open Source Lösungen?
 [ ] Welche Kontraste sind am "einfachsten zu benutzen"? 
 ```
 Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren, der einfach zu erreichen ist. Hierfür existieren bereits verschiedene Lösungen, die auch verschiedene Kontraste berücksichtigen. Eine vergleichende Liste von existierenden Tools sollte erstellt werden und auf dieser sollte anschließend entschieden werden, ob auf eine bestehende Möglichkeit zurück gegriffen werden kann und inwiefern diese in das Tool eingebaut werden kann.
@@ -78,6 +78,9 @@ Sehr einfach zu bedienen, der Nutzer drück die Leertaste und es wird eine neue 
 
 ####[colourlovers](http://www.colourlovers.com/)
 Leider grade in Maintenance, deswegen momentan kein Text.
+
+####[color-scheme-js](https://github.com/c0bra/color-scheme-js)
+JavaScript Library, die Farbpaletten erstellt. Es gibt 5 verschiedene Variationen, ähnlich wie bei Adobe Color CC. Ein Beispiel gibt es [hier](http://c0bra.github.io/color-scheme-js/). Leider liegt keine Lizenz bei, die Readme ist jedoch so geschrieben, als sei eine CC Lizenz intendiert.
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
