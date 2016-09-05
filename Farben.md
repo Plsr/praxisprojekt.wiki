@@ -32,6 +32,14 @@ throughout the lifespan <sup>[1](#footnote1)</sup>
 
 Die Frage in diesem Teil lautet also nicht, ob es möglich ist, Menschen mit Farben zu beeinflussen, sondern vielmehr _wie_. Wie bei allen Themen kann auch hier nicht zu sehr in die Tiefe gegangen werden, daher sollte der Fokus dieses Abschnittes darauf liegen einen kurzen Abriss zu geben, welche Farben (oder Farbkombinationen) welchen Effekt erzeugen. Hauptsächlich soll der Abschnitt "Farbwirkung" am Ende dabei behilflich sein, eine Grundfarbe für die Gestaltung zu finden, die nicht nur auf subjektiven Bewertungen beruht.
 
+### Beliebtheit von Farben
+Generell lässt sich keine absolute und allgemeingültige Regel aufstellen, welche Farben am beliebtesten sind. Dies hängt von verschiedenen Faktoren wie Herkunft, Kultur, Geschlecht und Charakterausprägung des Individuums ab. Für Westeuropäische Erwachsene weist aber die klassische Hierarchie eine hohe Gültigkeit auf:
+
+> Color preference studies have found slight variations in adult hue preference, but this classic hierarchy that Eysenck (1941) established has been generally correct for sixty years: blue, red, green, violet, orange, and yellow. 
+
+Es lässt sich aber auf feststellen, dass kalte Farbtöne beliebter sind als warme, was wiederum im Widerspruch mit der oben aufgestellten Hierarchie steht. Zwar scheint Blau immer eine solide Notfalllösung zu sein, jedoch sollte die Farbauswahl auf basis der Beliebtheit der Farben nur als letztes Mittel erfolgen.  
+Gibt es eine andere Möglichkeit, die Hauptfarbe einer Gestaltung zu definieren (siehe andere Kapitel), so sollte diese auch verwendet werden.
+
 ### Potenziell wichtige Begriffe
 #### Farbton
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
