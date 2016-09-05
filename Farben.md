@@ -8,4 +8,6 @@
   * Erstellen einer Farbpalette
   * Signalfarben
 
-## Resources 
+## Ressourcen
+### Farbwirkung 
+* [Color Psychology and Graphic Design Applications](http://digitalcommons.liberty.edu/cgi/viewcontent.cgi?article=1118&context=honors) 
