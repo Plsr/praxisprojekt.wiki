@@ -17,6 +17,8 @@
 ### Farbwirkung
 #### Potenziell wichtige Begriffe
 _Hue_  
+Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
+
 _Saturation_    
 _Color Temperature_  
 _Value_  
