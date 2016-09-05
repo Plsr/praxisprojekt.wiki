@@ -87,6 +87,16 @@ TODO:
 ```
 Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren, der einfach zu erreichen ist. Hierfür existieren bereits verschiedene Lösungen, die auch verschiedene Kontraste berücksichtigen. Eine vergleichende Liste von existierenden Tools sollte erstellt werden und auf dieser sollte anschließend entschieden werden, ob auf eine bestehende Möglichkeit zurück gegriffen werden kann und inwiefern diese in das Tool eingebaut werden kann.
 
+Zu Farbschemata schreibt Rose Rider:
+
+> Strong color schemes are important to effective design. Monochromatic designs, containing various shades and tints of one hue, are most effective for communicating simple messages (Fehrman & Fehrman, 2004). Multiple-color combinations can add depth, complexity, and additional meaning to design. A common two-hue combination involves complimentary colors, colors directly opposite each other on the color wheel (e.g., blue and orange, or red and green; Berman, 2007). Three-hue color harmonies often involve triads, colors located equally far from each other on the color wheel (Bleicher, 2005).
+
+und
+
+> Four-color schemes in general are more attractive than one- or two-color schemes (Shank & LaGarce, 1990). One-color schemes, however, were ranked more tasteful than their two- or four-color counterparts. A simple monochromatic color scheme can lend an air of sophisticated restraint while cutting costs (Nelson, 1994).
+
+Auch hier ist die Antwort wie so oft also: "Es kommt darauf an". Generell liefern aber alle unten gelisteten Tools alle der vorgestellten Farbschemata.
+
 ### Liste der Farbkontraste
 * Farbe-an-sich-Kontrast
 * Hell-Dunkel-Kontrast
