@@ -43,6 +43,11 @@ Die Wahrgenommene Helligkeit einer Farbe.
 
 
 ## Kontraste
+```
+TODO:
+[ ] Liste von Tools
+```
+Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren, der einfach zu erreichen ist. Hierfür existieren bereits verschiedene Lösungen, die auch verschiedene Kontraste berücksichtigen. Eine vergleichende Liste von existierenden Tools sollte erstellt werden und auf dieser sollte anschließend entschieden werden, ob auf eine bestehende Möglichkeit zurück gegriffen werden kann und inwiefern diese in das Tool eingebaut werden kann.
 
 ### Liste der Farbkontraste
 * Farbe-an-sich-Kontrast
