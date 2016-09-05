@@ -1,3 +1,7 @@
+```
+TODO:
+[ ] Besonderheiten bei Android & iOS?
+```
 ## Aufbau
 * [ ] Farbwirkung
 * [ ] Kontraste
@@ -46,6 +50,7 @@ Die Wahrgenommene Helligkeit einer Farbe.
 ```
 TODO:
 [ ] Liste von Tools
+    [ ] Colourlovers nochmal checken
 ```
 Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren, der einfach zu erreichen ist. Hierfür existieren bereits verschiedene Lösungen, die auch verschiedene Kontraste berücksichtigen. Eine vergleichende Liste von existierenden Tools sollte erstellt werden und auf dieser sollte anschließend entschieden werden, ob auf eine bestehende Möglichkeit zurück gegriffen werden kann und inwiefern diese in das Tool eingebaut werden kann.
 
@@ -57,6 +62,20 @@ Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren
 * Simultan-Kontrast
 * Qualitäts-Kontrast
 * Quantitäts-Kontrast
+
+### Liste von Tools zur Farbfindung
+
+####[Paletton](http://paletton.com/#uid=63L0u0kllllaFw0g0qFqFg0w0aF)
+Sehr simpel zu benutzen, der Nutzer wählt eine Grundfarbe und kann zwischen Benachbarten, Triadisch oder Tetraedisch angelegten Farben wählen. Dabei besteht immer auch die Möglichkeit, die Komplementärfarbe mit in die Farbpalette zu übernehmen. Das Tool erzeugt eine Farbpalette von 3 bis 4 Farben.
+
+####[Adobe Color CC](https://color.adobe.com/)
+Etwas umfangreicher als Paletton, es besteht die Wahl zwischen 6 verschiedenen Kontrasten. Das Tool erstellt eine Farbpalette von 5 Farben, die alle indivduell angepasst werden können. 
+
+####[Coolors](https://coolors.co)
+Sehr einfach zu bedienen, der Nutzer drück die Leertaste und es wird eine neue Palette erzeugt. Farben, die der Nutzer mag können "gelockt" werden und bleiben bei der nächsten Generierung stehen. Es wird nicht deutlich, auf welcher Grundlage die Farben ausgesucht werden. Das Tool liefert eine Farbpalette von 5 Farben.
+
+####[colourlovers](http://www.colourlovers.com/)
+Leider grade in Maintenance, deswegen momentan kein Text.
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
