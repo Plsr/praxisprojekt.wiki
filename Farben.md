@@ -40,6 +40,23 @@ Generell lässt sich keine absolute und allgemeingültige Regel aufstellen, welc
 Es lässt sich aber auf feststellen, dass kalte Farbtöne beliebter sind als warme, was wiederum im Widerspruch mit der oben aufgestellten Hierarchie steht. Zwar scheint Blau immer eine solide Notfalllösung zu sein, jedoch sollte die Farbauswahl auf basis der Beliebtheit der Farben nur als letztes Mittel erfolgen.  
 Gibt es eine andere Möglichkeit, die Hauptfarbe einer Gestaltung zu definieren (siehe andere Kapitel), so sollte diese auch verwendet werden.
 
+### Psychologische Wirkung von Farben
+Verschiedene Farben haben verschiedene Wirkungen auf einen Menschen. So erhöhen **warme Farbtöne** den Herzschlag und verursachen Hunger beim Betrachter.
+
+>  Warm colors raise the heart rate and increase hunger (Berman, 2007).
+
+**Kalte Farbtöne** wiederum haben einen beruhigenden Effekt auf den Betrachter:
+
+>  Cool hues, on the other hand, are recognized as more relaxing, and are collectively much better liked (Crozier, 1999). 
+
+Auch bei einzelnen Farben kann eine psychologische Wirkung nachgewiesen werden.
+
+#### Rot
+Rot hat viele verschiedene (und teilweise auch unterschiedliche) Wirkungen je nach Kontext, dass eine genaue Wirkung nicht festgestellt werden kann. So kann Rot als Signalfarbe für Gefahr stehen oder als Farbe für Romantik und Leidenschaft.
+
+#### Gelb und Orange
+Gelb und Orange rufen Erinnerungen an die Sonne hervor, sie gelten als fröhliche Farben, sind im allgemeinen aber eher unbeliebt. Gelb ist oft Heller als Weiß und wird als Signalfarbe genutzt, Orange erhöht (ähnlich wie Rot) den Herzschlag des Betrachters.
+
 ### Potenziell wichtige Begriffe
 #### Farbton
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
