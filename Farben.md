@@ -14,7 +14,7 @@
 * [Colour appeal in website design within and across cultures: A multi-method evaluation](http://www.sciencedirect.com/science/article/pii/S1071581909001116)
 * [Design Elements: Color Fundamentals](https://books.google.de/books?hl=en&lr=&id=VvZtmrTZa5AC&oi=fnd&pg=PA1&dq=color+psychology+graphic+design&ots=TJ0wdYhtgG&sig=qUvEKyx5TzmYRO0Ht8934SrSyIM#v=onepage&q&f=false)
 
-### Farbwirkung
+## Farbwirkung
 Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
 
 > Color filters humanity’s perception of the world and alters people’s relationships with
@@ -25,17 +25,17 @@ throughout the lifespan <sup>[1](#footnote1)</sup>
 
 Die Frage in diesem Teil lautet also nicht, ob es möglich ist, Menschen mit Farben zu beeinflussen, sondern vielmehr _wie_. Wie bei allen Themen kann auch hier nicht zu sehr in die Tiefe gegangen werden, daher sollte der Fokus dieses Abschnittes darauf liegen einen kurzen Abriss zu geben, welche Farben (oder Farbkombinationen) welchen Effekt erzeugen. Hauptsächlich soll der Abschnitt "Farbwirkung" am Ende dabei behilflich sein, eine Grundfarbe für die Gestaltung zu finden, die nicht nur auf subjektiven Bewertungen beruht.
 
-#### Potenziell wichtige Begriffe
-_Farbton_  
+### Potenziell wichtige Begriffe
+#### Farbton
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
 
-_Sättigung_  
+#### Sättigung  
 Die Sättigung einer Farbe bestimmt, wie kräftig sie wirkt. Zu Farben kann Schwarz oder Weiss gemischt werden, um eine niedrigere Sättigung zu erreichen. Auch hier muss der Effekt der verschiedenen Sättigungen überprüft werden. 
  
-_Farbtemperatur_  
+#### Farbtemperatur 
 Sagt aus, ob eine Farbe als Warm oder Kalt wahrgenommen wird. Hier sollten sich auch Rückschlüsse zu den generellen psychologischen Effekten von Farben ziehen lassen.
 
-_Luminanz_  
+#### Luminanz
 Die Wahrgenommene Helligkeit einer Farbe.
 
 
