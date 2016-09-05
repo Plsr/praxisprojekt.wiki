@@ -57,6 +57,12 @@ Rot hat viele verschiedene (und teilweise auch unterschiedliche) Wirkungen je na
 #### Gelb und Orange
 Gelb und Orange rufen Erinnerungen an die Sonne hervor, sie gelten als fröhliche Farben, sind im allgemeinen aber eher unbeliebt. Gelb ist oft Heller als Weiß und wird als Signalfarbe genutzt, Orange erhöht (ähnlich wie Rot) den Herzschlag des Betrachters.
 
+#### Blau
+Blau ist sehr gegensätzlich zu Rot, es verlangsam den Herzschlag, fördert Kreativität und "stillt" Hunger. Seine sonstigen Eigenschaften sind, wie auch schon bei Rot, nach Situation sehr verschieden.
+
+#### Grün
+Grün ändert seine Wirkung sehr stark abhängig von Farbtönen. Es kann für Natur stehen oder für Wohlstand, genauso aber für übernatürliches und Gift.
+
 ### Potenziell wichtige Begriffe
 #### Farbton
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
