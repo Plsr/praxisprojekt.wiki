@@ -15,6 +15,13 @@
 * [Design Elements: Color Fundamentals](https://books.google.de/books?hl=en&lr=&id=VvZtmrTZa5AC&oi=fnd&pg=PA1&dq=color+psychology+graphic+design&ots=TJ0wdYhtgG&sig=qUvEKyx5TzmYRO0Ht8934SrSyIM#v=onepage&q&f=false)
 
 ### Farbwirkung
+Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
+> Color filters humanity’s perception of the world and alters people’s relationships with
+their surroundings. It influences human perception, preference, and psychology
+throughout the lifespan <sup>[1](#footnote1)</sup>  
+
+> Colour has the potential to elicit emotions or behaviors [...] <sup>[2](#footnote2)</sup>
+
 #### Potenziell wichtige Begriffe
 _Farbton_  
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
@@ -27,3 +34,8 @@ Sagt aus, ob eine Farbe als Warm oder Kalt wahrgenommen wird. Hier sollten sich 
 
 _Luminanz_  
 Die Wahrgenommene Helligkeit einer Farbe.
+
+
+## Fußnoten
+<a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.
+<a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
