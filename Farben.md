@@ -16,9 +16,14 @@
 
 ### Farbwirkung
 #### Potenziell wichtige Begriffe
-_Hue_  
+_Farbton_  
 Der generelle Farbton. Hier sollte vor allem definiert sein, warum man welchen Farbton auswählt. Wichtig hierbei sind auch eventuelle psychologische Effekte auf den Betrachter und die Aussage von Farben an sich.
 
-_Saturation_    
-_Color Temperature_  
-_Value_  
+_Sättigung_  
+Die Sättigung einer Farbe bestimmt, wie kräftig sie wirkt. Zu Farben kann Schwarz oder Weiss gemischt werden, um eine niedrigere Sättigung zu erreichen. Auch hier muss der Effekt der verschiedenen Sättigungen überprüft werden. 
+ 
+_Farbtemperatur_  
+Sagt aus, ob eine Farbe als Warm oder Kalt wahrgenommen wird. Hier sollten sich auch Rückschlüsse zu den generellen psychologischen Effekten von Farben ziehen lassen.
+
+_Luminanz_  
+Die Wahrgenommene Helligkeit einer Farbe.
