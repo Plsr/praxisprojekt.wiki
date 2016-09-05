@@ -59,11 +59,11 @@ Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren
 ### Liste der Farbkontraste
 * Farbe-an-sich-Kontrast
 * Hell-Dunkel-Kontrast
-* Kalt-Warm-Kontrast
-* Komplementär-Kontrast
+* Kalt-Warm-Kontrast (*)
+* Komplementär-Kontrast (*)
 * Simultan-Kontrast
-* Qualitäts-Kontrast
-* Quantitäts-Kontrast
+* Qualitäts-Kontrast (*)
+* Quantitäts-Kontrast (*)
 
 ### Liste von Tools zur Farbfindung
 
