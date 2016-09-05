@@ -16,7 +16,7 @@
 
 ### Farbwirkung
 #### Potenziell wichtige Begriffe
-**Hue**  
-**Saturation**  
-**Color Temperature**  
-**Value**  
+_Hue_  
+_Saturation_    
+_Color Temperature_  
+_Value_  
