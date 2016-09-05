@@ -3,7 +3,7 @@ TODO:
 [ ] Besonderheiten bei Android & iOS?
 ```
 ## Aufbau
-* [ ] Farbwirkung
+* [x] Farbwirkung
 * [ ] Kontraste
 * [ ] Einsatz von Farben
   * Welche Regeln gibt es für den Einsatz von Farben bzgl. Quantität?
