@@ -16,11 +16,14 @@
 
 ### Farbwirkung
 Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
+
 > Color filters humanity’s perception of the world and alters people’s relationships with
 their surroundings. It influences human perception, preference, and psychology
 throughout the lifespan <sup>[1](#footnote1)</sup>  
 
 > Colour has the potential to elicit emotions or behaviors [...] <sup>[2](#footnote2)</sup>
+
+Die Frage in diesem Teil lautet also nicht, ob es möglich ist, Menschen mit Farben zu beeinflussen, sondern vielmehr _wie_. Wie bei allen Themen kann auch hier nicht zu sehr in die Tiefe gegangen werden, daher sollte der Fokus dieses Abschnittes darauf liegen einen kurzen Abriss zu geben, welche Farben (oder Farbkombinationen) welchen Effekt erzeugen. Hauptsächlich soll der Abschnitt "Farbwirkung" am Ende dabei behilflich sein, eine Grundfarbe für die Gestaltung zu finden, die nicht nur auf subjektiven Bewertungen beruht.
 
 #### Potenziell wichtige Begriffe
 _Farbton_  
