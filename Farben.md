@@ -14,6 +14,9 @@
 * [Colour appeal in website design within and across cultures: A multi-method evaluation](http://www.sciencedirect.com/science/article/pii/S1071581909001116)
 * [Design Elements: Color Fundamentals](https://books.google.de/books?hl=en&lr=&id=VvZtmrTZa5AC&oi=fnd&pg=PA1&dq=color+psychology+graphic+design&ots=TJ0wdYhtgG&sig=qUvEKyx5TzmYRO0Ht8934SrSyIM#v=onepage&q&f=false)
 
+### Kontraste
+* Johannes Itten: Kunst der Farbe
+
 ## Farbwirkung
 Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
 
@@ -38,6 +41,17 @@ Sagt aus, ob eine Farbe als Warm oder Kalt wahrgenommen wird. Hier sollten sich 
 #### Luminanz
 Die Wahrgenommene Helligkeit einer Farbe.
 
+
+## Kontraste
+
+### Liste der Farbkontraste
+* Farbe-an-sich-Kontrast
+* Hell-Dunkel-Kontrast
+* Kalt-Warm-Kontrast
+* Komplementär-Kontrast
+* Simultan-Kontrast
+* Qualitäts-Kontrast
+* Quantitäts-Kontrast
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
