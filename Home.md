@@ -5,3 +5,4 @@ In diesem Wiki finden sich Gedanken und Texte ohne Anspruch auf Vollständigkeit
 2. [MS2: Typographie](./Typographie)
 3. [MS3: Layout](./layout)
 4. [MS4: Struktur](./struktur)
+5. [MS5: Farben](./Farben)
