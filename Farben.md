@@ -51,6 +51,7 @@ Die Wahrgenommene Helligkeit einer Farbe.
 TODO:
 [ ] Liste von Tools
     [ ] Colourlovers nochmal checken
+    [ ] Gibt es Open Source Lösungen?
 [ ] Welche Kontraste sind am "einfachsten zu benutzen"? 
 ```
 Im Bereich der Kontraste besteht die Aufgabe darin, einen Kontrast zu definieren, der einfach zu erreichen ist. Hierfür existieren bereits verschiedene Lösungen, die auch verschiedene Kontraste berücksichtigen. Eine vergleichende Liste von existierenden Tools sollte erstellt werden und auf dieser sollte anschließend entschieden werden, ob auf eine bestehende Möglichkeit zurück gegriffen werden kann und inwiefern diese in das Tool eingebaut werden kann.
