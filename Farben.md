@@ -1,6 +1,7 @@
 ```
 TODO:
 [ ] Besonderheiten bei Android & iOS?
+[ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
 ```
 ## Aufbau
 * [x] Farbwirkung
