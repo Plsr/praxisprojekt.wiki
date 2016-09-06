@@ -22,6 +22,9 @@ TODO:
 ### Kontraste
 * Johannes Itten: Kunst der Farbe
 
+### Einsatz von Farben
+* [What makes a Brand look expensive?](http://dl.acm.org/citation.cfm?id=2892467)
+
 ## Farbwirkung
 Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
 
