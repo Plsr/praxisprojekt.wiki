@@ -126,8 +126,8 @@ JavaScript Library, die Farbpaletten erstellt. Es gibt 5 verschiedene Variatione
 
 ## Einsatz von Farben
 In diesem Kapitel soll es darum gehen, wie man Farben einsetzt, vor allem bezogen auf die Quantität. Die Frage der Quantität soll hier auf zwei Weisen verstanden werden:  
-1. Wie viele Farben sollten generell verwendet werden?  
-2. Wie groß sollte der Teil der Farbigen Elemente in der fertigen Gestaltung sein?
+ 1. Wie viele Farben sollten generell verwendet werden?  
+ 2. Wie groß sollte der Teil der Farbigen Elemente in der fertigen Gestaltung sein?
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
