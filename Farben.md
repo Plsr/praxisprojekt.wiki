@@ -137,6 +137,13 @@ In diesem Kapitel soll es darum gehen, wie man Farben einsetzt, vor allem bezoge
 Diese Frage wurde bereits im Kapitel [Kontraste](#kontraste-1) angesprochen. Hier wurde Rose Rider zitiert (eigentlich kein direktes Zitat, direkte Quelle muss noch gesucht werden), laut der Farbschemata von 1 bis 4 Farben ihre Daseinsberechtigung haben. Mit dieser Empfehlung soll auch hier weiter gearbeitet werden. Das Tool sollte also die Empfehlung aussprechen, nicht mehr als 4 Farben zu verwenden.  
 Ausgeschloßen hiervon sind leichte Farbabstufungen, die durch eine abgeänderte Sättigung erreicht wurden.
 
+### Anteil der farbigen Elemente
+Auch für den Anteil der Farbigen Elemente lässt sich keine allgemeine Regel formulieren. Zwar zeigen Studien, dass Webseiten mit wenigen Farben in der Regel als hochwertiger und teurer angesehen werden, jedoch kann dies nicht immer das Ziel von allen im Studiengang abgegebenen Artefakten sein. Es lässt sich jedenfalls nicht feststellen, dass ein gewisser Anteil an Farbigen Elementen auf einer Seite beim Betrachter einen besseren Eindruck hinterlässt.
+
+>  A watch website design composed of many products, many colors, little whitespace, and a large standard deviation of lightness will be perceived as a cheap brand.
+
+Hier sollte der Fokus also vielmehr darauf gelegt werden, dass die verwendeten Farben in Harmonie miteinander stehen, also zum Beispiel kein "Flimmern" auftritt.
+
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
 <a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
