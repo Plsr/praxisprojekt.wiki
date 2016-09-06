@@ -130,7 +130,7 @@ In diesem Kapitel soll es darum gehen, wie man Farben einsetzt, vor allem bezoge
  2. Wie groß sollte der Teil der Farbigen Elemente in der fertigen Gestaltung sein?
 
 ### Wie viele Farben sollten generell verwendet werden?
-Diese Frage wurde bereits im Kapitel [Kontraste](#Kontraste) angesprochen. Hier wurde Rose Rider zitiert (eigentlich kein direktes Zitat, direkte Quelle muss noch gesucht werden), laut der Farbschemata von 1 bis 4 Farben ihre Daseinsberechtigung haben. Mit dieser Empfehlung soll auch hier weiter gearbeitet werden. Das Tool sollte also die Empfehlung aussprechen, nicht mehr als 4 Farben zu verwenden.  
+Diese Frage wurde bereits im Kapitel [Kontraste](#kontraste-1) angesprochen. Hier wurde Rose Rider zitiert (eigentlich kein direktes Zitat, direkte Quelle muss noch gesucht werden), laut der Farbschemata von 1 bis 4 Farben ihre Daseinsberechtigung haben. Mit dieser Empfehlung soll auch hier weiter gearbeitet werden. Das Tool sollte also die Empfehlung aussprechen, nicht mehr als 4 Farben zu verwenden.  
 Ausgeschloßen hiervon sind leichte Farbabstufungen, die durch eine abgeänderte Sättigung erreicht wurden.
 
 ## Fußnoten
