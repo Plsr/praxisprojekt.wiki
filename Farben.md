@@ -156,6 +156,9 @@ Das Vorgehen aus dem Artikel wurde gewählt, weil es sehr simpel und einfach nac
 ### Finden einer Grundfarbe
 Das finden einer Grundfarbe wurde bereits im Kapitel [Farbwirkung](#farbwirkung-1) angeschnitten. In vielen Fällen ist die Grundfarbe bereits vorgegeben oder es gibt gute Anhaltspunkte, an denen man sie definieren kann. Solch ein Anhaltspunkt könnte zum Beispiel ein Logo sein. Oft liegen Vorlagen aus den entsprechenden Modulen vor, an denen man sich orientieren kann (und sollte). Außerdem gibt es Styleguides sowohl von der Technischen Hochschule Köln als  auch der Medieninformatik (zu den Styleguides ist allerdings anzumerken, dass sie bereits eine komplette Farbpalette enthalten). Weiterhin gibt es für native Plattformen bereits Farbvorgaben, siehe hierzu das entsprechende Kapitel.  
 
+Lässt sich all das oben genannte nicht anwenden, so muss eine andere Grundfarbe gefunden werden. Wie bereits im Kapitel [Farbwirkung](#farbwirkung-1) erwähnt gibt es hier keine universellen Regeln, auf deren Grundlage man eine sichere Entscheidung treffen könnte, hier spielen viel Charakteristiken der Zielgruppe eine Rolle. Die Zielgruppe für Artefakte kann mit recht großer Sicherheit als in Westeuropa lebende Erwachsene definiert werden, wodurch sich konkretere Regeln entwickeln lassen.  
+Der erste Schritt wäre die Auswahl eines Farbtones, hier kommt es ganz darauf an, ob die Anwendung eher ruhig oder eher aufregend wirken soll. Generell scheint sich aufgrund der Beliebtheit der Farbe auch das Verwenden eines Blautones empfehlen.  
+Auch finden sich im Web viele Listen mit Adjektiven, die bestimmten Farben zugeschrieben werden. Auch diese Listen wäre ein valider Ansatzpunkt.
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
