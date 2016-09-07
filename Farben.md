@@ -153,12 +153,18 @@ Nachdem die vorhergehenden Kapitel einige theoretische Grundlagen lieferten soll
 Hier bieten sich verschiedene Vorgehensweisen an, hier soll sich das Vorgehen aber Grob an [diesem Artikel](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/) orientieren. Inwieweit die Findung von Grautönen mit dem Tool realisiert werden kann, muss jedoch überprüft werden. Notfalls muss hier auf eine der anderen Vorgehensweisen zur Palettenfindung zurück gegriffen werden.  
 Das Vorgehen aus dem Artikel wurde gewählt, weil es sehr simpel und einfach nachzubilden ist.
 
+_Anmerkung: Das vorgehen kann je nach vorhandenem Material auch umgedreht werden, es kann also die Akzentfarbe die Farbe aus z.B. einem Logo sein und eine Harmonische Grundfarbe gefunden werden._
+
 ### Finden einer Grundfarbe
 Das finden einer Grundfarbe wurde bereits im Kapitel [Farbwirkung](#farbwirkung-1) angeschnitten. In vielen Fällen ist die Grundfarbe bereits vorgegeben oder es gibt gute Anhaltspunkte, an denen man sie definieren kann. Solch ein Anhaltspunkt könnte zum Beispiel ein Logo sein. Oft liegen Vorlagen aus den entsprechenden Modulen vor, an denen man sich orientieren kann (und sollte). Außerdem gibt es Styleguides sowohl von der Technischen Hochschule Köln als  auch der Medieninformatik (zu den Styleguides ist allerdings anzumerken, dass sie bereits eine komplette Farbpalette enthalten). Weiterhin gibt es für native Plattformen bereits Farbvorgaben, siehe hierzu das entsprechende Kapitel.  
 
 Lässt sich all das oben genannte nicht anwenden, so muss eine andere Grundfarbe gefunden werden. Wie bereits im Kapitel [Farbwirkung](#farbwirkung-1) erwähnt gibt es hier keine universellen Regeln, auf deren Grundlage man eine sichere Entscheidung treffen könnte, hier spielen viel Charakteristiken der Zielgruppe eine Rolle. Die Zielgruppe für Artefakte kann mit recht großer Sicherheit als in Westeuropa lebende Erwachsene definiert werden, wodurch sich konkretere Regeln entwickeln lassen.  
 Der erste Schritt wäre die Auswahl eines Farbtones, hier kommt es ganz darauf an, ob die Anwendung eher ruhig oder eher aufregend wirken soll. Generell scheint sich aufgrund der Beliebtheit der Farbe auch das Verwenden eines Blautones empfehlen.  
 Auch finden sich im Web viele Listen mit Adjektiven, die bestimmten Farben zugeschrieben werden. Auch diese Listen wäre ein valider Ansatzpunkt.
+
+### Finden einer Akzentfarbe
+Für die Akzentfarbe ist vor allem wichtig, dass sie mit der Grundfarbe harmoniert. Außerdem sollte sich sich deutlich von der Grundfarbe unterscheiden. (Die Ausnahme bildet hier ein Monochromatisches Farbschema, bei dem es keine Akzentfarbe an sich gibt.) Je nach Farbschema gibt es nicht nur eine Akzentfarbe sondern auch mehrere.  
+Zum finden der Akzentfarbe bietet sich zunächst de Komplementärfarbe der Grundfarbe an. Da diese auf der anderen Seite des Farbkreises liegt ist sichergestellt, dass sie sich von der Grundfarbe abhebt (also einen Akzent setzten kann) und mit ihr harmoniert. Sollte mehr als eine Akzentfarbe benötigt werden kann hier auf die triadische oder tetradische Farbfindung zurück gegriffen werden.
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
