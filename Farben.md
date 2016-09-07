@@ -1,6 +1,7 @@
 ```
 TODO:
 [ ] Besonderheiten bei Android & iOS?
+[ ] Besonderheiten bei anderen Artefakten?
 [ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
 ```
 ## Aufbau
@@ -24,6 +25,9 @@ TODO:
 
 ### Einsatz von Farben
 * [What makes a Brand look expensive?](http://dl.acm.org/citation.cfm?id=2892467)
+
+### Farbfindung
+* [A Simple Web Developer’s Guide To Color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/)
 
 ## Farbwirkung
 Generell lässt sich feststellen, dass Farben eine Wirkung auf die menschliche Wahrnehmung und ihr Verhalten haben. In den letzten drei Jahren konnte während des Moduls "Grundlagen der visuellen Kommunikation" beobachtet werden, wie ein Raum von über 100 Menschen fast einstimmig bestimmte Farbkombinationen mit Adjektiven belegte. Auch in der Forschung wir diese Annahme unterstützt:
@@ -143,6 +147,15 @@ Auch für den Anteil der Farbigen Elemente lässt sich keine allgemeine Regel fo
 >  A watch website design composed of many products, many colors, little whitespace, and a large standard deviation of lightness will be perceived as a cheap brand.
 
 Hier sollte der Fokus also vielmehr darauf gelegt werden, dass die verwendeten Farben in Harmonie miteinander stehen, also zum Beispiel kein "Flimmern" auftritt.
+
+## Farbfindung
+Nachdem die vorhergehenden Kapitel einige theoretische Grundlagen lieferten soll es in diesem Kapitel konkret um die Findung von Farben und das Erstellen von Farbpaletten gehen. Als erster Schritt werden wir uns hier mit dem Finden einer Grundfarbe beschäftigen, auf der aufbauend dann die anderen Farben der Palette gefunden werden können.  
+Hier bieten sich verschiedene Vorgehensweisen an, hier soll sich das Vorgehen aber Grob an [diesem Artikel](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/) orientieren. Inwieweit die Findung von Grautönen mit dem Tool realisiert werden kann, muss jedoch überprüft werden. Notfalls muss hier auf eine der anderen Vorgehensweisen zur Palettenfindung zurück gegriffen werden.  
+Das Vorgehen aus dem Artikel wurde gewählt, weil es sehr simpel und einfach nachzubilden ist.
+
+### Finden einer Grundfarbe
+Das finden einer Grundfarbe wurde bereits im Kapitel [Farbwirkung](#farbwirkung-1) angeschnitten. In vielen Fällen ist die Grundfarbe bereits vorgegeben oder es gibt gute Anhaltspunkte, an denen man sie definieren kann. Solch ein Anhaltspunkt könnte zum Beispiel ein Logo sein. Oft liegen Vorlagen aus den entsprechenden Modulen vor, an denen man sich orientieren kann (und sollte). Außerdem gibt es Styleguides sowohl von der Technischen Hochschule Köln als  auch der Medieninformatik (zu den Styleguides ist allerdings anzumerken, dass sie bereits eine komplette Farbpalette enthalten). Weiterhin gibt es für native Plattformen bereits Farbvorgaben, siehe hierzu das entsprechende Kapitel.  
+
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
