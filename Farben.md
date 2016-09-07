@@ -10,7 +10,7 @@ TODO:
 * [x] Einsatz von Farben
   * [x] Welche Regeln gibt es für den Einsatz von Farben bzgl. Quantität?
 * [ ] Farbfindung
-  * [ ] Finden von Grund- und Akztenfarbe
+  * [x] Finden von Grund- und Akztenfarbe
   * [ ] Erstellen einer Farbpalette
   * [ ] Signalfarben
 
