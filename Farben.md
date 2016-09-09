@@ -10,6 +10,8 @@ TODO:
 2. [Kontraste](#kontraste-1)
 3. [Einsatz von Farben](#einsatz-von-farben-1)
 4. [Farbfindung](#farbfindung-1)
+5. [Android & iOS](#android--ios)
+6. [Fußnoten](#fu%C3%9Fnoten)
 
 ## Ressourcen
 ### Farbwirkung 
