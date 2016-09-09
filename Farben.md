@@ -3,6 +3,7 @@ TODO:
 [ ] Besonderheiten bei Android & iOS?
 [ ] Besonderheiten bei anderen Artefakten?
 [ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
+[ ] PoC
 ```
 ## Aufbau
 * [x] Farbwirkung
@@ -11,7 +12,7 @@ TODO:
   * [x] Welche Regeln gibt es für den Einsatz von Farben bzgl. Quantität?
 * [ ] Farbfindung
   * [x] Finden von Grund- und Akztenfarbe
-  * [ ] Erstellen einer Farbpalette
+  * [x] Erstellen einer Farbpalette
   * [ ] Signalfarben
 
 ## Ressourcen
@@ -165,6 +166,16 @@ Auch finden sich im Web viele Listen mit Adjektiven, die bestimmten Farben zuges
 ### Finden einer Akzentfarbe
 Für die Akzentfarbe ist vor allem wichtig, dass sie mit der Grundfarbe harmoniert. Außerdem sollte sich sich deutlich von der Grundfarbe unterscheiden. (Die Ausnahme bildet hier ein Monochromatisches Farbschema, bei dem es keine Akzentfarbe an sich gibt.) Je nach Farbschema gibt es nicht nur eine Akzentfarbe sondern auch mehrere.  
 Zum finden der Akzentfarbe bietet sich zunächst de Komplementärfarbe der Grundfarbe an. Da diese auf der anderen Seite des Farbkreises liegt ist sichergestellt, dass sie sich von der Grundfarbe abhebt (also einen Akzent setzten kann) und mit ihr harmoniert. Sollte mehr als eine Akzentfarbe benötigt werden kann hier auf die triadische oder tetradische Farbfindung zurück gegriffen werden.
+
+### Erstellen einer Farbpalette
+```
+TODO:
+[ ] Author von Artikel eintragen
+```
+Nachdem Grund- und Akzentfarbe gefunden sind fehlen für eine nutzbare Farbpalette noch Grautöne. Hier läuft man recht schnell Gefahr, übermäßig viele verschiedene Grautöne zu nutzen, die sich nur marginal unterscheiden. Das ist in der Gestaltung ein weniger Großes Problem als in der anschließenden Umsetzung. In der Regel sollten 2-3 Grautöne ausreichend sein, ein hellerer und ein dunklerer.  
+Die einfachste Methode wäre es hier, neutrale Grautöne ohne andere Farben zu wählen. Welche Grautöne genau genutzt werden muss dabei Subjektiv entschieden werden. Denkbar wären zum Beispiel `#eeeeee` und `#666666`.
+
+Eine andere Methode wird im Artikel von !!SMASHING MAGAZINE!! (Server grade down, kann Author nicht checken. Sollte Seite downloaden) erläutert. Bei dieser Methode wird die Grundfarbe mit in die Grautöne eingearbeitet, was ein harmonischeres Bild erzeugt. Hier muss getestet werden, ob diese Methode automatisiert umsetzbar ist. Sollte dies der Fall sein, würde diese Methode bevorzugt werden.
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
