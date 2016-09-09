@@ -202,6 +202,11 @@ Darauf aufbauen kann aber später auch eine eigene Farbpalette verwendet werden.
 Die Android Guidelines geben eine Menge an Farben vor. Zusätzlich werden alle Farben mit einem Indikator für die Helligkeit versehen. Die Guidelines Empfehlen die Farben mit der Helligkeit 500 als Grundfarbe zu benutzen. Hiervon bilden sich dann hellere und dunklere Varianten, die für andere Elemente verwendet werden.  
 Die Guidelines stellen außerdem eine Menge von Akzentfarben bereit, die frei mit einer der Grundfarben kombiniert werden können. Die Akzentfarbe soll für interaktive Elemente verwendet werden.
 
+### iOS
+Die iOS-Richtlinien sind deutlich weniger konkret. Unter iOS wird Farbe vor allem dafür genutzt, um Interaktivität deutlich zu machen. Hier werden als Referenz die Systemfarben genannt.
+
+> In iOS, color can indicate interactivity, impart vitality, and provide visual continuity. Look to the system’s color scheme for guidance when picking app tint colors that look great individually and in combination, on both light and dark backgrounds.
+
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
 <a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
