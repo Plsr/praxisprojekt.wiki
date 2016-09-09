@@ -13,7 +13,7 @@ TODO:
 * [ ] Farbfindung
   * [x] Finden von Grund- und Akztenfarbe
   * [x] Erstellen einer Farbpalette
-  * [ ] Signalfarben
+  * [x] Signalfarben
 
 ## Ressourcen
 ### Farbwirkung 
@@ -176,6 +176,15 @@ Nachdem Grund- und Akzentfarbe gefunden sind fehlen für eine nutzbare Farbpalet
 Die einfachste Methode wäre es hier, neutrale Grautöne ohne andere Farben zu wählen. Welche Grautöne genau genutzt werden muss dabei Subjektiv entschieden werden. Denkbar wären zum Beispiel `#eeeeee` und `#666666`.
 
 Eine andere Methode wird im Artikel von !!SMASHING MAGAZINE!! (Server grade down, kann Author nicht checken. Sollte Seite downloaden) erläutert. Bei dieser Methode wird die Grundfarbe mit in die Grautöne eingearbeitet, was ein harmonischeres Bild erzeugt. Hier muss getestet werden, ob diese Methode automatisiert umsetzbar ist. Sollte dies der Fall sein, würde diese Methode bevorzugt werden.
+
+### Signalfarben
+Die üblichen Signalfarben fallen aus der Farbpalette heraus. Diese sind in der Regel Grün, Gelb und Rot. Dies bedeutet nicht, dass Grün, Gelb und Rot nicht als Farben in der Farbpalette vorkommen können, sie spielen einfach eine zusätzliche Rolle. Die Farben für die Buttons können von [Bootstrap](http://getbootstrap.com/css/#buttons-options) übernommen werden. Diese sind:  
+
+* Grün: `#5cb85c`
+* Gelb: `#f0ad4e`
+* Rot: `#c9302c`
+
+Hier stellt sich außerdem die Frage, wie häufig diese Warnfarben tatsächlich benötigt werden. Hauptsächlich treten sie in interaktiven Systemen auf, viele dieser interaktiven Systeme werden aber in Modulen an der Hochschule in Android umgesetzt, welches seine eigenen Guidelines zu Farben mitbringt. 
 
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
