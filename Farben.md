@@ -198,6 +198,10 @@ Die Android Guidelines geben keine spezifischen Farben vor, das Hauptaugenmerk l
 Da für Projekte im Hochschulkontext davon ausgegangen werden kann, dass keine Brand Identity vorliegt soll der Fokus hier darauf liegen, die von Google vordefinierten Farben zu verwenden. Vor allem soll interaktiv aufgezeigt werden, welche Elemente wie gefärbt werden sollte.  
 Darauf aufbauen kann aber später auch eine eigene Farbpalette verwendet werden.
 
+#### Vorgehen
+Die Android Guidelines geben eine Menge an Farben vor. Zusätzlich werden alle Farben mit einem Indikator für die Helligkeit versehen. Die Guidelines Empfehlen die Farben mit der Helligkeit 500 als Grundfarbe zu benutzen. Hiervon bilden sich dann hellere und dunklere Varianten, die für andere Elemente verwendet werden.  
+Die Guidelines stellen außerdem eine Menge von Akzentfarben bereit, die frei mit einer der Grundfarben kombiniert werden können. Die Akzentfarbe soll für interaktive Elemente verwendet werden.
+
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
 <a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
