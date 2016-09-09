@@ -5,15 +5,11 @@ TODO:
 [ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
 [ ] PoC
 ```
-## Aufbau
-* [x] Farbwirkung
-* [x] Kontraste
-* [x] Einsatz von Farben
-  * [x] Welche Regeln gibt es für den Einsatz von Farben bzgl. Quantität?
-* [x] Farbfindung
-  * [x] Finden von Grund- und Akztenfarbe
-  * [x] Erstellen einer Farbpalette
-  * [x] Signalfarben
+## Inhalt
+* [Farbwirkung](#farbwirkung-1)
+* [Kontraste](#kontraste-1)
+* [Einsatz von Farben](#einsatz-von-farben-1)
+* [Farbfindung](#farbfindung-1)
 
 ## Ressourcen
 ### Farbwirkung 
