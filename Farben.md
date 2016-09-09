@@ -1,6 +1,6 @@
 ```
 TODO:
-[ ] Besonderheiten bei Android & iOS?
+[x] Besonderheiten bei Android & iOS?
 [ ] Besonderheiten bei anderen Artefakten?
 [ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
 [ ] PoC
@@ -168,14 +168,10 @@ Für die Akzentfarbe ist vor allem wichtig, dass sie mit der Grundfarbe harmonie
 Zum finden der Akzentfarbe bietet sich zunächst de Komplementärfarbe der Grundfarbe an. Da diese auf der anderen Seite des Farbkreises liegt ist sichergestellt, dass sie sich von der Grundfarbe abhebt (also einen Akzent setzten kann) und mit ihr harmoniert. Sollte mehr als eine Akzentfarbe benötigt werden kann hier auf die triadische oder tetradische Farbfindung zurück gegriffen werden.
 
 ### Erstellen einer Farbpalette
-```
-TODO:
-[ ] Author von Artikel eintragen
-```
 Nachdem Grund- und Akzentfarbe gefunden sind fehlen für eine nutzbare Farbpalette noch Grautöne. Hier läuft man recht schnell Gefahr, übermäßig viele verschiedene Grautöne zu nutzen, die sich nur marginal unterscheiden. Das ist in der Gestaltung ein weniger Großes Problem als in der anschließenden Umsetzung. In der Regel sollten 2-3 Grautöne ausreichend sein, ein hellerer und ein dunklerer.  
 Die einfachste Methode wäre es hier, neutrale Grautöne ohne andere Farben zu wählen. Welche Grautöne genau genutzt werden muss dabei Subjektiv entschieden werden. Denkbar wären zum Beispiel `#eeeeee` und `#666666`.
 
-Eine andere Methode wird im Artikel von !!SMASHING MAGAZINE!! (Server grade down, kann Author nicht checken. Sollte Seite downloaden) erläutert. Bei dieser Methode wird die Grundfarbe mit in die Grautöne eingearbeitet, was ein harmonischeres Bild erzeugt. Hier muss getestet werden, ob diese Methode automatisiert umsetzbar ist. Sollte dies der Fall sein, würde diese Methode bevorzugt werden.
+Eine andere Methode wird im [Artikel von Laura Elizabeth](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/) erläutert. Bei dieser Methode wird die Grundfarbe mit in die Grautöne eingearbeitet, was ein harmonischeres Bild erzeugt. Hier muss getestet werden, ob diese Methode automatisiert umsetzbar ist. Sollte dies der Fall sein, würde diese Methode bevorzugt werden.
 
 ### Signalfarben
 Die üblichen Signalfarben fallen aus der Farbpalette heraus. Diese sind in der Regel Grün, Gelb und Rot. Dies bedeutet nicht, dass Grün, Gelb und Rot nicht als Farben in der Farbpalette vorkommen können, sie spielen einfach eine zusätzliche Rolle. Die Farben für die Buttons können von [Bootstrap](http://getbootstrap.com/css/#buttons-options) übernommen werden. Diese sind:  
