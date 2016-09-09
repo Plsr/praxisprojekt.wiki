@@ -1,7 +1,7 @@
 ```
 TODO:
 [x] Besonderheiten bei Android & iOS?
-[ ] Besonderheiten bei anderen Artefakten?
+[x] Besonderheiten bei anderen Artefakten?
 [ ] Direkte Zitate aus Studie von Rose Rider erarbeiten
 [ ] PoC
 ```
