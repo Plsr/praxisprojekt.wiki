@@ -190,6 +190,14 @@ Hier stellt sich außerdem die Frage, wie häufig diese Warnfarben tatsächlich 
 Für beide Betriebssyteme liegen Guidelines bezüglich der visuellen Gestaltung, auch im Bezug auf Farben vor. An diese soll sich auch das Tool halten. Das Tool soll hier aber nicht nur auf diese Guidelines verweisen oder sie wiederholen, sondern eine interaktive Möglichkeit bilden, auch für diese Plattformen eine Farbpalette zu erstellen.  
 Da die beiden Plattformen sich in ihren Richtlinien deutlich unterscheiden werden sie hier auch getrennt behandelt.
 
+### Android
+Die Android Guidelines geben keine spezifischen Farben vor, das Hauptaugenmerk liegt darauf, dass interaktive Elemente genügend Kontrast aufweisen.  
+
+> Your app's color palette may be defined by using a custom palette suited to your brand, [...]. Alternatively, you may use the material design color palette. All color palettes should include sufficient contrast between different UI elements.
+
+Da für Projekte im Hochschulkontext davon ausgegangen werden kann, dass keine Brand Identity vorliegt soll der Fokus hier darauf liegen, die von Google vordefinierten Farben zu verwenden. Vor allem soll interaktiv aufgezeigt werden, welche Elemente wie gefärbt werden sollte.  
+Darauf aufbauen kann aber später auch eine eigene Farbpalette verwendet werden.
+
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
 <a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
