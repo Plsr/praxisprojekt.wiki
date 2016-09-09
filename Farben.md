@@ -6,10 +6,10 @@ TODO:
 [ ] PoC
 ```
 ## Inhalt
-* [Farbwirkung](#farbwirkung-1)
-* [Kontraste](#kontraste-1)
-* [Einsatz von Farben](#einsatz-von-farben-1)
-* [Farbfindung](#farbfindung-1)
+1. [Farbwirkung](#farbwirkung-1)
+2. [Kontraste](#kontraste-1)
+3. [Einsatz von Farben](#einsatz-von-farben-1)
+4. [Farbfindung](#farbfindung-1)
 
 ## Ressourcen
 ### Farbwirkung 
