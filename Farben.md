@@ -186,6 +186,10 @@ Die üblichen Signalfarben fallen aus der Farbpalette heraus. Diese sind in der 
 
 Hier stellt sich außerdem die Frage, wie häufig diese Warnfarben tatsächlich benötigt werden. Hauptsächlich treten sie in interaktiven Systemen auf, viele dieser interaktiven Systeme werden aber in Modulen an der Hochschule in Android umgesetzt, welches seine eigenen Guidelines zu Farben mitbringt. 
 
+## Android & iOS
+Für beide Betriebssyteme liegen Guidelines bezüglich der visuellen Gestaltung, auch im Bezug auf Farben vor. An diese soll sich auch das Tool halten. Das Tool soll hier aber nicht nur auf diese Guidelines verweisen oder sie wiederholen, sondern eine interaktive Möglichkeit bilden, auch für diese Plattformen eine Farbpalette zu erstellen.  
+Da die beiden Plattformen sich in ihren Richtlinien deutlich unterscheiden werden sie hier auch getrennt behandelt.
+
 ## Fußnoten
 <a name="footnote1">1</a>: Cyr, D., Head, M., & Larios, H. (2010). Colour appeal in website design within and across cultures: A multi-method evaluation. International journal of human-computer studies, 68(1), 1-21.  
 <a name="footnote2">2</a>: Rider, R. M. (2010). Color psychology and graphic design applications. Senior Honors Papers, 111.
