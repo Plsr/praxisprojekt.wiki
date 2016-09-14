@@ -50,3 +50,14 @@ img {
   height: auto;
 }
 ```
+
+#### Eine gegebene Fläche ausfüllen
+Die meisten Fehler bei der Skalierung passieren vermutlich dann, wenn ein Bild eine gegebene Fläche ausfüllen soll, die nicht das gleiche Seitenverhältnis hat wie das Bild. Das folgende Bild illustriert das Problem.
+
+![Illustration des problems](https://github.com/Plsr/praxisprojekt/blob/master/images/images/problem-illustration.png?raw=true)
+
+Die Lösung für dieses problem ist es, das Bild im richtigen Seitenverhältnis zu skalieren und dann zu beschneiden.
+
+![Richtige Lösung](https://github.com/Plsr/praxisprojekt/blob/master/images/images/solution-cut.png?raw=true)
+
+![Falsche Lösung](https://github.com/Plsr/praxisprojekt/blob/master/images/images/solution-skew.png?raw=true)
