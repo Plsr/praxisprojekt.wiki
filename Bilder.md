@@ -61,3 +61,20 @@ Die Lösung für dieses problem ist es, das Bild im richtigen Seitenverhältnis 
 ![Richtige Lösung](https://github.com/Plsr/praxisprojekt/blob/master/images/images/solution-cut.png?raw=true)
 
 ![Falsche Lösung](https://github.com/Plsr/praxisprojekt/blob/master/images/images/solution-skew.png?raw=true)
+
+Im Web muss hier mit einem `background-image` gearbeitet werden.
+
+**HTML:**
+```html
+<div class="bg-image"></div>
+```
+
+**CSS:**
+```CSS
+.bg-image {
+  width: 300px;
+  height: 400px;
+  background-image: url("http://chrispop.de/wp-content/uploads/IMG_20160616_085058.jpg");
+  background-size: cover;
+}
+```
