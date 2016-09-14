@@ -29,3 +29,9 @@ _Abb. 2: Anwendung mit einem echten Bild._
 
 ![Bild falsch skaliert](https://github.com/Plsr/praxisprojekt/blob/master/images/images/ratio-wrong.png?raw=true)
 _Abb.3: Falsche Anwendung, nur die lange Seite des Bildes wurde verändert, das skalierte Bild ist gestaucht._
+
+#### Konkrete Anwendung
+In den meisten Textverarbeitungsprogrammen sowie Grafikprogrammen ist die Anwendung denkbar simpel: Bei der Bearbeitung eines Bildes werden verschiedene Punkt angeboten, an denen das Bild verändert werden kann. Hier sollte immer eine der Eckpunkte verwendet werden, da dieser beide Kanten eines Bildes verändert.
+
+![Anwendungsbeispiel Microsoft Word](https://github.com/Plsr/praxisprojekt/blob/master/images/images/image-word.png?raw=true)
+_Abb. 4: Beispiel der Bildmanipulation in Microsoft Word._
