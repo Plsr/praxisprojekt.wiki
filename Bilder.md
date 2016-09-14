@@ -20,7 +20,12 @@ Gestreckte oder gestauchte Bilder sorgen beim Betrachter für einen unprofession
 Die Ursache für gestreckte oder gestauchte Bilder ist das Mißachten des Seitenverhältnisses, d.h. es wird nur eine Seite des Bildes verlängert/verkürzt und die andere bleibt unverändert. Die folgenden Beispiele geben einen Einblick in richtige und falsche Handhabung des Seitenverhältnisses.
 
 ![Seitenverhältnis Schmema](https://github.com/Plsr/praxisprojekt/blob/master/images/images/ratio-scheme.png?raw=true)
+_Abb. 1: Obwohl das Bild verkleinert wurde, wurde das Seitenverhältnis von 4:3 beibehalten, das skalierte Bild ist nicht gestreckt oder gestaucht._
+
 
 ![Bild korrekt skaliert](https://github.com/Plsr/praxisprojekt/blob/master/images/images/ratio-right.png?raw=true)
+_Abb. 2: Anwendung mit einem echten Bild._
+
 
 ![Bild falsch skaliert](https://github.com/Plsr/praxisprojekt/blob/master/images/images/ratio-wrong.png?raw=true)
+_Abb.3: Falsche Anwendung, nur die lange Seite des Bildes wurde verändert, das skalierte Bild ist gestaucht._
