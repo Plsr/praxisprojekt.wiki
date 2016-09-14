@@ -74,7 +74,7 @@ Im Web muss hier mit einem `background-image` gearbeitet werden.
 .bg-image {
   width: 300px;
   height: 400px;
-  background-image: url("http://chrispop.de/wp-content/uploads/IMG_20160616_085058.jpg");
+  background-image: url("image/landscape.jpg");
   background-size: cover;
 }
 ```
