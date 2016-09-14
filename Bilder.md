@@ -16,3 +16,5 @@ Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen
 Die in der Fehleranalyse am häufigsten festgestellten begangenen Fehler im Bezug auf Bilder waren Strecken & Stauchen von Bildern und das Hochskalieren von Bildern, was zu verpixelten Bildern führte (wow ist der Satz kacko). Diesen Fehlern kann sehr leicht vorgebeugt werden, jedoch lässt das Tool hier nicht allzu viel interaktiven Spielraum zu. Vermutlich wird es hier also um eine reine Lehreinheit gehen.
 
 ### Strecken & Stauchen
+Gestreckte oder gestauchte Bilder sorgen beim Betrachter für einen unprofessionellen Eindruck und sollte daher vermieden werden.
+Die Ursache für gestreckte oder gestauchte Bilder ist das Mißachten des Seitenverhältnisses, d.h. es wird nur eine Seite des Bildes verlängert/verkürzt und die andere bleibt unverändert. Die folgenden Beispiele geben einen Einblick in richtige und falsche Handhabung des Seitenverhältnisses.
