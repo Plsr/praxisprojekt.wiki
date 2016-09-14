@@ -7,7 +7,7 @@ Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen
   * [x] Verpixelt
 * [x] Wann welchen Filetype verwenden?
   * [x] Filetypes und ihre Eigenschaften
-* [ ] Resolution & DPI
+* [ ] DPI
 
 ## Ressourcen
 * [Computer Graphics Programming: GKS — The Graphics Standard](https://books.google.de/books?hl=en&lr=&id=FcaqCAAAQBAJ&oi=fnd&pg=PA2&dq=raster+graphicsdefinition&ots=Auk4C-b4W2&sig=IISa5qVa6ORrR30hDVnB3Habx6k#v=onepage&q=raster%20graphicsdefinition&f=false)
@@ -108,3 +108,10 @@ Kann ebenfalls verwendet werden, wenn transparente Hintergründe benötigt werde
 
 ### GIF
 Kann generell bei Animationen oder großen, einfarbigen Flächen verwendet werden. Für transparente Hintergründe weniger gut geeignet als PNG und SVG
+
+## DPI
+Der Begriff DPI (Dots per Inch) wird insbesondere in zwei Bereichen wichtig:  
+* Hochauflösende Displays (z.B. Retina)
+* Print (vor allem Plakate)
+
+Das Tool soll hier keine Schritt für Schritt Anleitung geben, wie in den beiden Fällen zu verfahren ist, sondern eher eine erinnernde Funktion übernehmen und dan Nutzer darauf hinweisen, dass in diesen Beiden Fällen die Bilder in einer ausreichend großen Auflösung vorliegen müssen.
