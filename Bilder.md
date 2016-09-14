@@ -2,9 +2,9 @@ Der Abschnitt Bilder versteht sich als technischer Abschnitt. Hier soll es nicht
 Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen finden, die als richtig oder falsch eingestuft werden können. 
 
 ## Aufbau
-* [ ] Do's & Dont's
+* [x] Do's & Dont's
   * [x] Strecken und Stauchen
-  * [ ] Verpixelt
+  * [x] Verpixelt
 * [ ] Wann welchen Filetype verwenden?
   * [ ] Filetypes und ihre Eigenschaften
 * [ ] Resolution & DPI
@@ -92,3 +92,4 @@ Das folgende Bild zeigt ein Beispiel dieses rasters:
 Beim skalieren dieses Bildes muss also eine neue Anzahl an Pixeln in diesem Raster erzeugt werden. Beim Skalieren ist dies kein Problem, da benachbarte Pixel zu einem neuen "verschmelzen" und aufgrund des kleineren Bildes kein Unterschied zu erkennen ist.  
 Beim skalieren nach oben müssen aber neue Pixel ohne Datengrundlage erzeugt werden, was in der Regel zu größeren Pixeln führt und das Bild verpixelt wirken lässt.
 
+Die Lösung ist hier also, Bilder nach Möglichkeit nicht größer zu skalieren als ihre Originalgröße.
