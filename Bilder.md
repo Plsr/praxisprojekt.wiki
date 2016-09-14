@@ -1,3 +1,6 @@
+Der Abschnitt Bilder versteht sich als technischer Abschnitt. Hier soll es nicht um Komposition oder Bearbeitung gehen sondern darum, Bilder in Dokumenten vernünftig einzusetzen.  
+Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen finden, die als richtig oder falsch eingestuft werden können. 
+
 ## Aufbau
 * [ ] Do's & Dont's
   * [ ] Strecken und Stauchen
@@ -8,3 +11,8 @@
 
 ## Ressourcen
 * [Computer Graphics Programming: GKS — The Graphics Standard](https://books.google.de/books?hl=en&lr=&id=FcaqCAAAQBAJ&oi=fnd&pg=PA2&dq=raster+graphicsdefinition&ots=Auk4C-b4W2&sig=IISa5qVa6ORrR30hDVnB3Habx6k#v=onepage&q=raster%20graphicsdefinition&f=false)
+
+## Do's & Dont's
+Die in der Fehleranalyse am häufigsten festgestellten begangenen Fehler im Bezug auf Bilder waren Strecken & Stauchen von Bildern und das Hochskalieren von Bildern, was zu verpixelten Bildern führte (wow ist der Satz kacko). Diesen Fehlern kann sehr leicht vorgebeugt werden, jedoch lässt das Tool hier nicht allzu viel interaktiven Spielraum zu. Vermutlich wird es hier also um eine reine Lehreinheit gehen.
+
+### Strecken & Stauchen
