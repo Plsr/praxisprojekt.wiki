@@ -3,7 +3,7 @@ Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen
 
 ## Aufbau
 * [ ] Do's & Dont's
-  * [ ] Strecken und Stauchen
+  * [x] Strecken und Stauchen
   * [ ] Verpixelt
 * [ ] Wann welchen Filetype verwenden?
   * [ ] Filetypes und ihre Eigenschaften
