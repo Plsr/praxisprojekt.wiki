@@ -93,3 +93,18 @@ Beim skalieren dieses Bildes muss also eine neue Anzahl an Pixeln in diesem Rast
 Beim skalieren nach oben müssen aber neue Pixel ohne Datengrundlage erzeugt werden, was in der Regel zu größeren Pixeln führt und das Bild verpixelt wirken lässt.
 
 Die Lösung ist hier also, Bilder nach Möglichkeit nicht größer zu skalieren als ihre Originalgröße.
+
+## Dateiformate
+Generell haben die verschiedenen Bildformate auch verschiedene Vor- und Nachteile. Im Zuge dieses Tools, das ein grundlegend solide visuelle Gestaltung garantieren soll werden jedoch nur die drastischsten dieser Vor- und Nachteile erwähnt. So können sich die verschiedenen Dateiformate in Bezug auf Größe und Qualität unterscheiden, dies soll jedoch nur in Extremfällen erwähnt werden, oder anders gesagt: Die perfekte Optimierung von Bilder in ihrer Größe wird hier vernachlässigt.
+
+### JPEG
+JPEG ist häufig das Go-To Format für Bilder. Daran ist generell auch nichts auszusetzen. Lässt man Optimierungen außer acht kann dazu geraten werden, JPEG zu nutzen solange man keine besondern Features (wie z.B. Transparenzen oder Skalierung) benötigt.
+
+### PNG
+Sollte genutzt werden, wenn man transparente Hintergründe benötigt.
+
+### SVG
+Kann ebenfalls verwendet werden, wenn transparente Hintergründe benötigt werden. Lässt sich als Vektorformat außerdem ohne Verluste nach oben oder unten Skalieren.
+
+### GIF
+Kann generell bei Animationen oder großen, einfarbigen Flächen verwendet werden. Für transparente Hintergründe weniger gut geeignet als PNG und SVG
