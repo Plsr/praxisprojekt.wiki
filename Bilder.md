@@ -18,3 +18,5 @@ Die in der Fehleranalyse am häufigsten festgestellten begangenen Fehler im Bezu
 ### Strecken & Stauchen
 Gestreckte oder gestauchte Bilder sorgen beim Betrachter für einen unprofessionellen Eindruck und sollte daher vermieden werden.
 Die Ursache für gestreckte oder gestauchte Bilder ist das Mißachten des Seitenverhältnisses, d.h. es wird nur eine Seite des Bildes verlängert/verkürzt und die andere bleibt unverändert. Die folgenden Beispiele geben einen Einblick in richtige und falsche Handhabung des Seitenverhältnisses.
+
+![Seitenverhältnis Schmema](https://github.com/Plsr/praxisprojekt/blob/master/images/images/ratio-scheme.png?raw=true)
