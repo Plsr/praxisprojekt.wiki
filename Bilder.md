@@ -35,3 +35,18 @@ In den meisten Textverarbeitungsprogrammen sowie Grafikprogrammen ist die Anwend
 
 ![Anwendungsbeispiel Microsoft Word](https://github.com/Plsr/praxisprojekt/blob/master/images/images/image-word.png?raw=true)
 _Abb. 4: Beispiel der Bildmanipulation in Microsoft Word._
+
+Auch im Web ist die richtige Skalierung von Bildern leicht zu erreichen. Die CSS-Attribute `width` und `height` haben einen Standardwert von `auto`, alle Bilder werden also zunächst in Originalgröße angezeigt. Soll eine bestimmte Größe erreicht werden, kann entweder die `width` oder die `height` auf den gewünschten Wert gesetzt werden. Solange der jeweils andere Wert auf `auto` steht wird das Seitenverhältnis beibehalten.
+
+**HTML:**
+```html
+<img src="images/landscape.jpg">
+```
+
+**CSS:**
+```CSS
+img {
+  width: 400px;
+  height: auto;
+}
+```
