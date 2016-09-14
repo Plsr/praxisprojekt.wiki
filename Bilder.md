@@ -78,3 +78,17 @@ Im Web muss hier mit einem `background-image` gearbeitet werden.
   background-size: cover;
 }
 ```
+
+### Verpixelte Bilder
+Bilder sind in der Regel verpixelt, weil sie größer als ihre Originalgröße skaliert wurden. Eine Skalierung nach unten macht dabei keine Probleme. Um zu verstehen, warum das so ist muss zunächst geklärt werden, wie Bitmap-Bilder funktionieren.
+
+> Raster graphics — Definition 
+Computer graphics in which a display image is composed of an array of pixels arranged in rows and columns. 
+
+Das folgende Bild zeigt ein Beispiel dieses rasters:
+
+![Raster Beispiel](https://github.com/Plsr/praxisprojekt/blob/master/images/images/raster.png?raw=true)
+
+Beim skalieren dieses Bildes muss also eine neue Anzahl an Pixeln in diesem Raster erzeugt werden. Beim Skalieren ist dies kein Problem, da benachbarte Pixel zu einem neuen "verschmelzen" und aufgrund des kleineren Bildes kein Unterschied zu erkennen ist.  
+Beim skalieren nach oben müssen aber neue Pixel ohne Datengrundlage erzeugt werden, was in der Regel zu größeren Pixeln führt und das Bild verpixelt wirken lässt.
+
