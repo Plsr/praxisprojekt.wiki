@@ -7,7 +7,7 @@ Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen
   * [x] Verpixelt
 * [x] Wann welchen Filetype verwenden?
   * [x] Filetypes und ihre Eigenschaften
-* [ ] DPI
+* [x] DPI
 
 ## Ressourcen
 * [Computer Graphics Programming: GKS — The Graphics Standard](https://books.google.de/books?hl=en&lr=&id=FcaqCAAAQBAJ&oi=fnd&pg=PA2&dq=raster+graphicsdefinition&ots=Auk4C-b4W2&sig=IISa5qVa6ORrR30hDVnB3Habx6k#v=onepage&q=raster%20graphicsdefinition&f=false)
