@@ -5,8 +5,8 @@ Aufgrund dessen lassen sich in diesem Kapitel auch deutlich mehr Vorgehensweisen
 * [x] Do's & Dont's
   * [x] Strecken und Stauchen
   * [x] Verpixelt
-* [ ] Wann welchen Filetype verwenden?
-  * [ ] Filetypes und ihre Eigenschaften
+* [x] Wann welchen Filetype verwenden?
+  * [x] Filetypes und ihre Eigenschaften
 * [ ] Resolution & DPI
 
 ## Ressourcen
