@@ -15,3 +15,4 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
 
 ### Generell zu beachten
 * [Designing for Easy Interaction](http://alistapart.com/article/designing-for-easy-interaction)
+* [Human Computer Interaction](https://www.researchgate.net/profile/Alan_Dix/publication/224927543_Human-Computer_Interaction/links/02e7e51a84759ab04d000000.pdf)
