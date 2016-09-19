@@ -16,3 +16,4 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
 ### Generell zu beachten
 * [Designing for Easy Interaction](http://alistapart.com/article/designing-for-easy-interaction)
 * [Human Computer Interaction](https://www.researchgate.net/profile/Alan_Dix/publication/224927543_Human-Computer_Interaction/links/02e7e51a84759ab04d000000.pdf)
+* [Touch Key Design for Target Selection on a Mobile Phone](https://pdfs.semanticscholar.org/f05e/6a13836b03a2f2940c28084811577d8d99c8.pdf)
