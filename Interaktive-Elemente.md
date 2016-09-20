@@ -39,3 +39,13 @@ Eine Studie Park, Han, Park, Cho belegt, dass die Fehlerrate bei kleineren Eleme
 > Small touch keys have poor performance in terms of the success rate and the number of errors according to the results. 
 
 Für die exakte Größe von Elementen gibt es keine genaue Zahl. [Apple](https://developer.apple.com/ios/human-interface-guidelines/visual-design/layout/) empfiehlt hier einen Touch-Bereich von mindestens 44pt x 44pt, [Google](https://developers.google.com/speed/docs/insights/SizeTapTargetsAppropriately) spricht von 48px im CSS und auch [Microsoft](https://msdn.microsoft.com/en-us/windows/uwp/input-and-devices/guidelines-for-targeting) empfiehlt 40px. Hieran kann sich das Tool in seiner Empfehlung also orientieren.
+
+## Elemente
+
+### Buttons
+Wie viele der interaktiven Elemente stellen Buttons eine Metapher dar:
+
+> These regions are referred to as buttons because they are purposely made to resemble the push buttons you would find on control panel.
+
+Weiterhin bilden Buttons eine abgetrennte Region im Interface. Buttons führen nur eine Aktion aus, diese ist durch einen Text und/oder ein Icon repräsentiert. Klassische Button bestehen also aus einem Vordergrund mit Text und/oder Icon und einem Hintergrund. In manchen Betriebssystemen (z.B. den neuere Versionen von iOS) können Buttons auch nur als Text auftreten. Der Hintergrund ist dann nicht mehr sichtbar, jedoch bleibt die Click-Area gleich. Weiterhin gibt es Versionen, bei denen der Hintergrund transparent ist und nur die Abgrenzungen des Buttons markiert werden.    
+Es bietet sich an, Buttons (und auch andere Elemente) mit der Akzentfarbe zu kennzeichnen.
