@@ -59,3 +59,9 @@ Die Material Design Guidelines spezifizieren 3 unterschiedliche Versionen von Bu
 _[Floating Action Button](https://material.google.com/components/buttons-floating-action-button.html#)_  
 Pro Screen gibt es maximal einen Floating Action Button. Der Floating Action Button repräsentiert die auf dem Screen am häufigsten verwendete Aktion. Floating Action Buttons sollten nur "positive" Aktionen repräsentieren.  
 Der Button ist in der Regel 56dp x 56dp groß, rund, ist nur mit einem Icon (in der Größe 24dp x 24dp) beschriftet und hat einen Schatten (deswegen auch "Floating"). Als Farbe bietet sich die gewählte Akzentfarbe an. Bei einer Interaktion wird er dunkler und sein Schatten entfernt sich ein Stück nach unten (er schwebt nach der Metapher also höher).
+
+![Floating Action Buttons Maße](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/FAB/FAB-Measurements.png?raw=true)
+
+Mit den vom User zuvor ausgewählten Farben können der Normale und der Gedrückte Zustand des Buttons sehr simpel dargestellt werden. Der Schatten wird hier nicht mit dargestellt, da es für diesen eine Funktion zur Berechnung in der Android Library gibt und genaue Daten nicht bekannt sind. Das nachfolgende Bild zeigt die Färbung am Beispiel der Akzentfarbe Pink auf.
+
+![Floating Action Button Farbe](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/FAB/FAB-Colors.png?raw=true)
