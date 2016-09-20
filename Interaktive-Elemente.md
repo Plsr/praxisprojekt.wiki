@@ -66,6 +66,7 @@ Mit den vom User zuvor ausgewählten Farben können der Normale und der Gedrück
 
 ![Floating Action Button Farbe](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/FAB/FAB-Colors.png?raw=true)
 
-_[Raised Buttons](https://material.google.com/components/buttons.html#buttons-raised-buttons)_
+_[Raised Buttons](https://material.google.com/components/buttons.html#buttons-raised-buttons)_  
 Raised Buttons sollten genutzt werden, um Interaktivität auf einem Screen deutlich zu machen. Sie sollten immer dann genutzt werden, wenn der Anwendungsfall nicht für einen Floating Action Button oder Flat Buttons spricht.  
-Raised Buttons sind mindestens 88dp breit, 36dp hoch, haben einen Corner-Radius von 2dp und ihre Labels sind immer groß geschrieben. Ihr Verhalten bei Interaktion ist ähnlich dem von Floating Action Buttons, sie werden dunkler und schweben höher.
+Raised Buttons sind mindestens 88dp breit, 36dp hoch, haben einen Corner-Radius von 2dp und ihre Labels sind immer groß geschrieben. Ihr Verhalten bei Interaktion ist ähnlich dem von Floating Action Buttons, sie werden dunkler und schweben höher.  
+Sie lassen sich genau so einfärben, wie es beim Floating Action Button der Fall ist.
