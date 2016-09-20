@@ -49,3 +49,9 @@ Wie viele der interaktiven Elemente stellen Buttons eine Metapher dar:
 
 Weiterhin bilden Buttons eine abgetrennte Region im Interface. Buttons führen nur eine Aktion aus, diese ist durch einen Text und/oder ein Icon repräsentiert. Klassische Button bestehen also aus einem Vordergrund mit Text und/oder Icon und einem Hintergrund. In manchen Betriebssystemen (z.B. den neuere Versionen von iOS) können Buttons auch nur als Text auftreten. Der Hintergrund ist dann nicht mehr sichtbar, jedoch bleibt die Click-Area gleich. Weiterhin gibt es Versionen, bei denen der Hintergrund transparent ist und nur die Abgrenzungen des Buttons markiert werden.    
 Es bietet sich an, Buttons (und auch andere Elemente) mit der Akzentfarbe zu kennzeichnen.
+
+#### Android
+Die Material Design Guidelines spezifizieren 3 unterschiedliche Versionen von Buttons:  
+1. Floating Action Buttons
+2. Raised Button
+3. Flat Button
