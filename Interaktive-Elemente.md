@@ -55,3 +55,7 @@ Die Material Design Guidelines spezifizieren 3 unterschiedliche Versionen von Bu
  1. Floating Action Buttons  
  2. Raised Button  
  3. Flat Button  
+
+_[Floating Action Button](https://material.google.com/components/buttons-floating-action-button.html#)_  
+Pro Screen gibt es maximal einen Floating Action Button. Der Floating Action Button repräsentiert die auf dem Screen am häufigsten verwendete Aktion. Floating Action Buttons sollten nur "positive" Aktionen repräsentieren.  
+Der Button ist in der Regel 56dp x 56dp groß, rund, ist nur mit einem Icon (in der Größe 24dp x 24dp) beschriftet und hat einen Schatten (deswegen auch "Floating"). Als Farbe bietet sich die gewählte Akzentfarbe an. Bei einer Interaktion wird er dunkler und sein Schatten entfernt sich ein Stück nach unten (er schwebt nach der Metapher also höher).
