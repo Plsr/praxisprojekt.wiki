@@ -1,11 +1,11 @@
 Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-Computer-Interaktion, vor allem in der theoretischen Herleitung. Trotzdem sind es im Bereich der interaktiven Elemente am Ende visuelle Elemente, die gestaltet werden müssen, um eine gute Benutzerfreundlichkeit zu bieten. Die theoretische Herleitung ist zwar notwendig, soll aber möglichst gering gehalten werden.
 
 ## Aufbau
-* [ ] Generell zu beachten
+* [x] Generell zu beachten
   * [x] Kennzeichnen von interaktiven Elementen
-  * [ ] Benutzbarkeit von interaktiven Elementen
-* [ ] Buttons
-* [ ] Andere Elemente
+  * [x] Benutzbarkeit von interaktiven Elementen
+* [ ] Elemente
+  * [ ] Buttons
   * [ ] Input
   * [ ] Select & Radio
   * [ ] Dropdown
