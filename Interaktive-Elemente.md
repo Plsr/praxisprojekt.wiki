@@ -52,6 +52,6 @@ Es bietet sich an, Buttons (und auch andere Elemente) mit der Akzentfarbe zu ken
 
 #### Android
 Die Material Design Guidelines spezifizieren 3 unterschiedliche Versionen von Buttons:  
-1. Floating Action Buttons
-2. Raised Button
-3. Flat Button
+ 1. Floating Action Buttons  
+ 2. Raised Button  
+ 3. Flat Button  
