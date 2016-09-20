@@ -65,3 +65,7 @@ Der Button ist in der Regel 56dp x 56dp groß, rund, ist nur mit einem Icon (in 
 Mit den vom User zuvor ausgewählten Farben können der Normale und der Gedrückte Zustand des Buttons sehr simpel dargestellt werden. Der Schatten wird hier nicht mit dargestellt, da es für diesen eine Funktion zur Berechnung in der Android Library gibt und genaue Daten nicht bekannt sind. Das nachfolgende Bild zeigt die Färbung am Beispiel der Akzentfarbe Pink auf.
 
 ![Floating Action Button Farbe](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/FAB/FAB-Colors.png?raw=true)
+
+_[Raised Buttons](https://material.google.com/components/buttons.html#buttons-raised-buttons)_
+Raised Buttons sollten genutzt werden, um Interaktivität auf einem Screen deutlich zu machen. Sie sollten immer dann genutzt werden, wenn der Anwendungsfall nicht für einen Floating Action Button oder Flat Buttons spricht.  
+Raised Buttons sind mindestens 88dp breit, 36dp hoch, haben einen Corner-Radius von 2dp und ihre Labels sind immer groß geschrieben. Ihr Verhalten bei Interaktion ist ähnlich dem von Floating Action Buttons, sie werden dunkler und schweben höher.
