@@ -51,6 +51,11 @@ Weiterhin bilden Buttons eine abgetrennte Region im Interface. Buttons führen n
 Es bietet sich an, Buttons (und auch andere Elemente) mit der Akzentfarbe zu kennzeichnen.
 
 #### Android
+```
+TODO:
+[ ] Was genau ist Ziel dieses Abschnittes?
+```
+
 Die Material Design Guidelines spezifizieren 3 unterschiedliche Versionen von Buttons:  
  1. Floating Action Buttons  
  2. Raised Button  
