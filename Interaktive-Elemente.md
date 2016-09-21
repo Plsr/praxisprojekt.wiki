@@ -70,3 +70,10 @@ _[Raised Buttons](https://material.google.com/components/buttons.html#buttons-ra
 Raised Buttons sollten genutzt werden, um Interaktivität auf einem Screen deutlich zu machen. Sie sollten immer dann genutzt werden, wenn der Anwendungsfall nicht für einen Floating Action Button oder Flat Buttons spricht.  
 Raised Buttons sind mindestens 88dp breit, 36dp hoch, haben einen Corner-Radius von 2dp und ihre Labels sind immer groß geschrieben. Ihr Verhalten bei Interaktion ist ähnlich dem von Floating Action Buttons, sie werden dunkler und schweben höher.  
 Sie lassen sich genau so einfärben, wie es beim Floating Action Button der Fall ist.
+
+_[Flat Buttons](https://material.google.com/components/buttons.html#buttons-flat-buttons)_  
+Flat Buttons werden inline für nicht sehr prominente Aktionen und in Dialogen verwendet. Inline Buttons bestehen zunächst nur aus farbiger Schrift und haben keinen Hintergrund. Bei Interaktion füllen sie sich mit Farbe. Sie haben die folgenden Maße:  
+* Höhe: 36dp (48dp touch target)
+* Weite: mindestens 88dp
+* Horizontaler Innenabstand: 8dp
+* Horizontaler Außenabstand: 8dp
