@@ -82,3 +82,16 @@ Flat Buttons werden inline für nicht sehr prominente Aktionen und in Dialogen v
 * Weite: mindestens 88dp
 * Horizontaler Innenabstand: 8dp
 * Horizontaler Außenabstand: 8dp
+
+#### iOS
+Die Human Interface Guidelines sind im bezug auf die visuelle Gestaltung von Buttons deutlich weniger explizit als die Material Design Guidelines und beziehen sich eher auf die verwendung der verschiedenen Button-Typen. Die Guidelines lassen es dem Entwickler offen, komplett eigene Buttons zu gestalten:  
+
+> You can also design fully custom buttons.
+
+Hier soll trotzdem zum Einen auf die System Buttons und zum anderen auf die anderen vorgestellten Buttons eingegangen werden. Weiterhin gilt für die Custom Buttons das schon oben genannte Prinzip der Verwundung der Akzentfarbe als Farbe für die Buttons.
+
+_System Buttons_  
+In der Regel haben System Buttons weder einen Rahmen noch einen Hintergrund und bestehen lediglich aus farbiger Schrift. Rahmen oder Hintergrund können bei Bedarf aber genutzt werden. Die Textfarbe sollte hier die für die App gewählte Akzentfarbe sein.
+
+_Andere Buttons_  
+Die Guidelines spezifizieren noch drei andere Typen von Buttons, die sich zwar in ihrem Einsatzgebiet unterscheiden, jedoch kaum in ihrer visuellen Gestaltung. Alle bestehen aus einem runden Rahmen mit einem Icon in der Mitte und sind in der Akzentfarbe gefärbt.
