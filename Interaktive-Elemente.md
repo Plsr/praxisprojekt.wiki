@@ -6,7 +6,7 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
   * [x] Benutzbarkeit von interaktiven Elementen
 * [ ] Elemente
   * [ ] Buttons
-  * [ ] Input
+  * [ ] Text Fields
   * [ ] Select & Radio
   * [ ] Dropdown
   * [ ] Link
@@ -95,3 +95,23 @@ In der Regel haben System Buttons weder einen Rahmen noch einen Hintergrund und 
 
 _Andere Buttons_  
 Die Guidelines spezifizieren noch drei andere Typen von Buttons, die sich zwar in ihrem Einsatzgebiet unterscheiden, jedoch kaum in ihrer visuellen Gestaltung. Alle bestehen aus einem runden Rahmen mit einem Icon in der Mitte und sind in der Akzentfarbe gefärbt.
+
+### Text Fields
+Viele der Ansprüche an Buttons treffen auch auf Text Fields zu. Zwar dienen sie dem annehmen von User Input, trotzdem sollten sie ein ausreichend großes Touch Target darstellen.  
+Abstrakt betrachtet stellen Inputs einen Bereich dar, in dem der User Daten eingeben kann. Dieser Bereich wird klar abgetrennt, häufig mit einem erklärenden Label versehen und zeigt falsche Angaben direkt an. In der expliziten Gestaltung unterscheiden sich Web, Android und iOS jedoch.
+
+#### Web
+Im Web wird ein Text Field über ein `input`-Element mit dem type `text` erstellt. Eine Simple Umsetzung eines Text Fields mit erklärendem Label sähe wie folgt aus: 
+
+``` html
+<input name="firstname" placeholder="First name" type="text"></input>
+```
+
+Alternativ kann statt dem Placholder auch ein Label außerhalb des input fields vergeben werden:
+
+``` html
+<label for="firstname">First name</label>
+<input name="firstname" type="text"></input>
+```
+
+Interagiert der User mit dem Text Field wird ein blinkender Cursor im Inneren platziert und der Rand des Elements färbt sich blau. Das Element lässt sich beliebig anpassen, so könnte zum Beispiel die Akzentfarbe im Focus State genutzt werden, jedoch ist auch das Standardverhalten benutzbar.
