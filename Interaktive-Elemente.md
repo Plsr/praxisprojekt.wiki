@@ -117,3 +117,10 @@ Alternativ kann statt dem Placholder auch ein Label außerhalb des input fields 
 Interagiert der User mit dem Text Field wird ein blinkender Cursor im Inneren platziert und der Rand des Elements färbt sich blau. Das Element lässt sich beliebig anpassen, so könnte zum Beispiel die Akzentfarbe im Focus State genutzt werden, jedoch ist auch das Standardverhalten benutzbar.
 
 ![Verschiedene Text Fields im Web](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/TextFields/TextFields-Web.png?raw=true)
+
+#### Android
+Unter Android sind die input fields abstrahierter und besehen nur aus einem Label und einem Divider (einem horizontalen Strich). Bei Aktivierung floatet das Label nach oben und wird kleiner und der Divider färbt sich. Für die Färbung würde sich auch hier die zuvor gewählte Akzentfarbe anbieten.  
+Hier muss außerdem getestet werden, ob das Text field mit der gewählten Akzentfarbe funktioniert, wenn der Hintergrund in der Hauptfarbe gefärbt ist.
+
+#### iOS
+Unter iOS ist wenig für die visuelle Gestaltung spezifiziert, aber auch hier bestehen die Text Fields aus einem Label und einem Divider. Die Text Fields passen sich visuell nicht an die Akzentfarbe an und können aus Xcode übernommen werden.
