@@ -115,3 +115,5 @@ Alternativ kann statt dem Placholder auch ein Label außerhalb des input fields 
 ```
 
 Interagiert der User mit dem Text Field wird ein blinkender Cursor im Inneren platziert und der Rand des Elements färbt sich blau. Das Element lässt sich beliebig anpassen, so könnte zum Beispiel die Akzentfarbe im Focus State genutzt werden, jedoch ist auch das Standardverhalten benutzbar.
+
+![Verschiedene Text Fields im Web](https://github.com/Plsr/praxisprojekt/blob/master/images/elements/TextFields/TextFields-Web.png?raw=true)
