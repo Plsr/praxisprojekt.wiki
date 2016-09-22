@@ -4,11 +4,11 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
 * [x] Generell zu beachten
   * [x] Kennzeichnen von interaktiven Elementen
   * [x] Benutzbarkeit von interaktiven Elementen
-* [ ] Elemente
+* [x] Elemente
   * [x] Buttons
   * [x] Text Fields
   * [x] Select & Radio
-  * [ ] Link
+  * [x] Link
 
 ## Ressourcen
 
