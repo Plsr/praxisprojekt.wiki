@@ -5,10 +5,9 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
   * [x] Kennzeichnen von interaktiven Elementen
   * [x] Benutzbarkeit von interaktiven Elementen
 * [ ] Elemente
-  * [ ] Buttons
-  * [ ] Text Fields
-  * [ ] Select & Radio
-  * [ ] Dropdown
+  * [x] Buttons
+  * [x] Text Fields
+  * [x] Select & Radio
   * [ ] Link
 
 ## Ressourcen
@@ -17,6 +16,7 @@ Diese Kapitel vermischt sich inhaltlich stark mit Themengebieten aus der Mensch-
 * [Designing for Easy Interaction](http://alistapart.com/article/designing-for-easy-interaction)
 * [Human Computer Interaction](https://www.researchgate.net/profile/Alan_Dix/publication/224927543_Human-Computer_Interaction/links/02e7e51a84759ab04d000000.pdf)
 * [Touch Key Design for Target Selection on a Mobile Phone](https://pdfs.semanticscholar.org/f05e/6a13836b03a2f2940c28084811577d8d99c8.pdf)
+* [Guidelines for Visualizing Links](https://www.nngroup.com/articles/guidelines-for-visualizing-links/)
 
 ## Generell zu beachten
 
@@ -124,3 +124,13 @@ Hier muss außerdem getestet werden, ob das Text field mit der gewählten Akzent
 
 #### iOS
 Unter iOS ist wenig für die visuelle Gestaltung spezifiziert, aber auch hier bestehen die Text Fields aus einem Label und einem Divider. Die Text Fields passen sich visuell nicht an die Akzentfarbe an und können aus Xcode übernommen werden.
+
+### Select & Radio
+Select und Radio Buttons unterscheiden sich sowohl in ihrem Aussehen, als auch in ihrer Funktionsweise. Radio Buttons werden genutzt um genau eine aus vielen Optionen auszuwählen, Select oder Checkboxes um beliebig viele aus vielen Optionen zu wählen. Radio Buttons sind auf allen Plattformen rund, Checkboxes eckig und werden mit einem Haken befüllt, wenn sie aktiviert sind. Auf allen Plattformen gibt es vorgefertigte Lösungen, mit denen gearbeitet werden kann.
+
+### Links
+Links sollten generell durch eine andere Farbe und eine Unterstreichung gekennzeichnet werden: 
+
+> To maximize the perceived affordance of clickability, color and underline the link text. Users shouldn't have to guess or scrub the page to find out where they can click.
+
+Als Farbe bietet sich auch hier die Akzentfarbe an.
