@@ -5,6 +5,11 @@ TODO:
 - Skizzen machen
 ```
 
+```
+NOTES:
+Der Benutzer braucht einen Ratgeber, welches Grid System für seine Zwecke nützlich ist und einen Ratgeber, wie und welche vorgefertigten Systeme er nutzen kann.
+```
+
 ## Ressourcen
 * [Making and Breaking the Grid: A Graphic Design Layout Workshop](https://books.google.de/books?hl=en&lr=&id=gmVlWKlwrRwC&oi=fnd&pg=PT6&dq=design+grid+psychology&ots=PoMI3XnhKS&sig=VqEHvyUIGqhMWtUe4ikGARe1LH0#v=onepage&q&f=false)
 * [Superior pattern processing is the essence of the evolved human brain](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4141622/)
