@@ -1,5 +1,10 @@
 [D R A F T]
 
+```
+TODOS:
+- Welcher Ansatz wurde überhaupt gewählt?
+```
+
 ## Warum wurde dieser Ansatz gewählt?
 
 Da das Tool dazu eingesetzt werden soll, Benutzer beim Erstellen von Gestaltungslösungen im Hochschulkontext zu unterstützen macht ein Fehlerorienteirter Ansatz zunächst durchaus Sinn. Damit wird gewährleistet, dass das Tool in jedem Fall die Bereiche abdeckt, in denen häufig Fehler auftreten. Natürlich muss das Tool nicht nur auf Bereiche beschränkt sein, in denen Fehler auftreten.  
