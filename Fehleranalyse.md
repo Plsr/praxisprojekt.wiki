@@ -3,6 +3,7 @@
 ```
 TODOS:
 - Welcher Ansatz wurde überhaupt gewählt und welche anderen Möglichkeiten gab es?
+- Definierte Bereiche mit einem Buch oder Studienverlaufsplan vergleichen
 ```
 
 ## Warum wurde dieser Ansatz gewählt?
