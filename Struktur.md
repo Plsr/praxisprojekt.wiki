@@ -1,3 +1,11 @@
+```
+TODO:
+- Mögliche Umsetzung?
+- Welche Elemente habe i.d.R. wie viel Whitespace?
+- Wie weiss ich, wann ich das richtige Maß an Whitespace gefunden habe?
+- Gibt es noch andere Regeln?
+```
+
 ## Ressourcen
 * [The Elements of Graphic Design: Space, Unity, Page Architecture, and Type](https://books.google.de/books?hl=en&lr=&id=zQNrCgAAQBAJ&oi=fnd&pg=PP10&dq=design+whitespace&ots=a6XeMKEOxs&sig=kGVl_zO4Vh1k1pQkSk_Z5gUqIBc#v=onepage&q&f=false)
 * [Whitespace](http://alistapart.com/article/whitespace)
