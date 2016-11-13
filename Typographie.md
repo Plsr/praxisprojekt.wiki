@@ -1,3 +1,8 @@
+```
+TODO:
+- In vernünftig lesbare Form bringen, in der auch die Ergebnisse klar werden.
+```
+
 ## Ressourcen
 
 * [Typogui.de](http://www.typogui.de/)
