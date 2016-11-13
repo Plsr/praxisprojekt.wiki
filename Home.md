@@ -1,6 +1,13 @@
-``` TODO:
+``` 
+TODO:
 - Einleitung schreiben
 ```
+
+```
+NOTES:
+- Ziel des Tools: Leuten helfen, aber interaktiv. User nicht von oben herab behandeln, sondern mit ihm zusammen eine gute Lösung für sein Problem finden
+```
+
 In diesem Wiki finden sich Gedanken und Texte ohne Anspruch auf Vollständigkeit. Das Wiki dient mir zum festhalten von Ideen und Ergebnissen solange sie nicht in die tatsächliche Dokumentation übernommen wurden.
 
 ## Inhalt
