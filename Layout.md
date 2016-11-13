@@ -1,5 +1,6 @@
 ```
 TODO:
+- So schreiben, dass es als Doku abgegeben werden kann
 - Beleg finden, dass das Menschliche Gehirn geordnete Dinge lieber mag
 - Beispiele von Grid Systems zeigen
 - Skizzen machen
