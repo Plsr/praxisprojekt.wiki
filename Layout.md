@@ -1,3 +1,10 @@
+```
+TODO:
+- Beleg finden, dass das Menschliche Gehirn geordnete Dinge lieber mag
+- Beispiele von Grid Systems zeigen
+- Skizzen machen
+```
+
 ## Ressourcen
 * [Making and Breaking the Grid: A Graphic Design Layout Workshop](https://books.google.de/books?hl=en&lr=&id=gmVlWKlwrRwC&oi=fnd&pg=PT6&dq=design+grid+psychology&ots=PoMI3XnhKS&sig=VqEHvyUIGqhMWtUe4ikGARe1LH0#v=onepage&q&f=false)
 * [Superior pattern processing is the essence of the evolved human brain](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4141622/)
