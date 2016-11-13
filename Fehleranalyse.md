@@ -2,7 +2,7 @@
 
 ```
 TODOS:
-- Welcher Ansatz wurde überhaupt gewählt?
+- Welcher Ansatz wurde überhaupt gewählt und welche anderen Möglichkeiten gab es?
 ```
 
 ## Warum wurde dieser Ansatz gewählt?
